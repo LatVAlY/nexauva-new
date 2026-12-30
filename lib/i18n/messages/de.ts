@@ -8,6 +8,10 @@ export const de: Messages = {
         "Nexauva ist eine KI-Beratung: KI-Diagnose, KI-Pilotprojekt, laufende KI-Beratung, Automatisierung und individuelle Software.",
     },
     contact: { title: "Kontakt – Nexauva", description: "Buchen Sie ein kostenloses Gespräch oder schreiben Sie uns." },
+    about: {
+      title: "Über uns – Nexauva",
+      description: "Nexauva wird von Abdelfettah Latrache geführt. Sie arbeiten direkt mit dem Ingenieur, der Ihre KI-Lösung baut.",
+    },
   },
   common: {
     bookCall: "Kostenloses Gespräch buchen",
@@ -169,6 +173,15 @@ export const de: Messages = {
         ],
         cta: "Gespräch buchen",
       },
+    ],
+  },
+  about: {
+    title: "Sie arbeiten direkt mit dem Ingenieur,",
+    accent: "der es baut.",
+    paragraphs: [
+      "Ich bin Abdelfettah Latrache, Gründer von Nexauva. Seit 8 Jahren entwickle ich Software und KI-Systeme für den produktiven Einsatz, unter anderem für Mercedes-Benz und Siemens.",
+      "Ich habe Nexauva gegründet, weil viele KI-Projekte bei den Folien stehen bleiben. Ich helfe Ihnen herauszufinden, wo sich KI lohnt, baue die erste Lösung und sorge dafür, dass Ihr Team sie nutzt.",
+      "Sitz in Deutschland. Ich arbeite auf Deutsch, Englisch, Französisch und Arabisch.",
     ],
   },
   team: {

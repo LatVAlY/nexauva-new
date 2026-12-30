@@ -8,6 +8,10 @@ export const fr: Messages = {
         "Nexauva est un cabinet de conseil en IA : diagnostic IA, pilote IA, conseil IA continu, automatisation et logiciels sur mesure.",
     },
     contact: { title: "Contact – Nexauva", description: "Réservez un appel gratuit ou envoyez-nous un message." },
+    about: {
+      title: "À propos – Nexauva",
+      description: "Nexauva est dirigé par Abdelfettah Latrache. Vous travaillez directement avec l'ingénieur qui construit votre solution d'IA.",
+    },
   },
   common: {
     bookCall: "Réserver un appel gratuit",
@@ -169,6 +173,15 @@ export const fr: Messages = {
         ],
         cta: "Réserver un appel",
       },
+    ],
+  },
+  about: {
+    title: "Vous travaillez directement avec",
+    accent: "l'ingénieur qui construit.",
+    paragraphs: [
+      "Je suis Abdelfettah Latrache, fondateur de Nexauva. Depuis 8 ans, je construis des logiciels et des systèmes d'IA qui tournent en production, notamment pour Mercedes-Benz et Siemens.",
+      "J'ai créé Nexauva parce que beaucoup de projets d'IA s'arrêtent aux présentations. Je vous aide à trouver où l'IA est rentable, je construis la première solution et je veille à ce que votre équipe l'utilise.",
+      "Basé en Allemagne. Je travaille en français, anglais, allemand et arabe.",
     ],
   },
   team: {

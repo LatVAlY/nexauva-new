@@ -23,8 +23,8 @@ export function Navigation() {
   }, [])
 
   const navLinks = [
-    // About and Services only exist in English; other languages use the home page sections
-    { href: locale === "en" ? "/about" : `/${locale}#team`, label: t.nav.about },
+    // Services only exists in English; other languages use the home page section
+    { href: localizedHref(locale, "/about"), label: t.nav.about },
     { href: locale === "en" ? "/services" : `/${locale}#offers`, label: t.nav.services },
     { href: localizedHref(locale, "/#contact"), label: t.nav.contact },
   ]
