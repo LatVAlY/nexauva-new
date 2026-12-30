@@ -173,7 +173,7 @@ export const fr: Messages = {
     accent: "équipe",
     subtitle:
       "8 ans à construire des systèmes d'IA et des logiciels en production, notamment pour Mercedes-Benz et Siemens. Lauréat du Microsoft x 42 Wolfsburg Code Challenge. EN · FR · AR · DE.",
-    founderRole: "Fondateur · Tech Lead chez ButterflAI · Principal AI Engineer",
+    founderRole: "Fondateur · Principal AI Engineer · Ancien Tech Lead chez ButterflAI",
   },
   work: {
     title: "Nos",
@@ -186,8 +186,8 @@ export const fr: Messages = {
     experience: [
       {
         name: "ButterflAI",
-        tag: "Tech Lead",
-        description: "Direction technique chez ButterflAI.",
+        tag: "Tech Lead jusqu'en 2025",
+        description: "Direction technique chez ButterflAI jusqu'en décembre 2025.",
       },
       {
         name: "Mercedes-Benz",
