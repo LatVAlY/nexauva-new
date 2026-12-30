@@ -1,7 +1,7 @@
 export const en = {
   meta: {
     home: {
-      title: "Nexauva – Where Ideas Meet Intelligence",
+      title: "Nexauva – AI Strategy & Engineering",
       description:
         "Nexauva is an AI consultancy: AI diagnostic, AI pilot, ongoing AI advisory, automation and custom software.",
     },

@@ -30,7 +30,7 @@ const notoSansArabic = Noto_Sans_Arabic({
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://nexauva.com"
 
 export const metadata: Metadata = {
-  title: "Nexauva – Where Ideas Meet Intelligence",
+  title: "Nexauva – AI Strategy & Engineering",
   description: "Nexauva delivers intelligent AI solutions: automation, analytics, conversational AI, and consulting.",
   generator: "nextjs",
   metadataBase: new URL(siteUrl),
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     apple: [{ url: "/simple-2.png" }],
   },
   openGraph: {
-    title: "Nexauva – Where Ideas Meet Intelligence",
+    title: "Nexauva – AI Strategy & Engineering",
     description: "Intelligent AI solutions: automation, analytics, conversational AI, and consulting.",
     type: "website",
     url: siteUrl,
@@ -53,13 +53,13 @@ export const metadata: Metadata = {
         url: "/meta-link-share.png",
         width: 1200,
         height: 630,
-        alt: "Nexauva – Where Ideas Meet Intelligence",
+        alt: "Nexauva – AI Strategy & Engineering",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Nexauva – Where Ideas Meet Intelligence",
+    title: "Nexauva – AI Strategy & Engineering",
     description: "Intelligent AI solutions: automation, analytics, conversational AI, and consulting.",
     images: ["/meta-link-share.png"],
   },
