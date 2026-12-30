@@ -8,10 +8,11 @@ import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { Card } from "@/components/ui/card"
 import { ArrowRight } from "lucide-react"
+import Link from "next/link"
 import { useLocale } from "@/components/locale-provider"
 
 export function ContactForm() {
-  const { t, isRtl } = useLocale()
+  const { t, locale, isRtl } = useLocale()
   const f = t.contact.form
   const [formData, setFormData] = useState({
     fullName: "",
@@ -219,6 +220,12 @@ export function ContactForm() {
           {isSubmitting ? f.sending : f.submit}
           <ArrowRight className="w-4 h-4 rtl:rotate-180" />
         </Button>
+        <p className="text-xs text-muted-foreground leading-relaxed">
+          {f.privacyNote}{" "}
+          <Link href={locale === "de" ? "/datenschutz" : "/privacy"} className="underline underline-offset-4">
+            {t.footer.privacy}
+          </Link>
+        </p>
       </form>
     </Card>
   )
