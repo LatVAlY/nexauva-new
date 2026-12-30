@@ -200,12 +200,6 @@ export const de: Messages = {
           "Entwicklung produktionsreifer Produkte für Siemens, als Softwareentwickler bei einem deutschen Softwareunternehmen.",
       },
     ],
-    reach: {
-      tag: "In meiner Laufbahn",
-      name: "Über 13 Unternehmen",
-      description:
-        "Vom Start-up bis zum Weltkonzern: Ich habe Unternehmen geholfen, aus Ideen funktionierende Software zu machen.",
-    },
   },
   faq: {
     badge: "FAQ",

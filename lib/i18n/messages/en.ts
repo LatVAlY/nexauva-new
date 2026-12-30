@@ -193,12 +193,6 @@ export const en = {
           "Delivered production-ready products for Siemens, as a software engineer at a German software company.",
       },
     ],
-    reach: {
-      tag: "Across my career",
-      name: "13+ companies",
-      description:
-        "From startups to global corporations, I have helped companies turn ideas into working software.",
-    },
   },
   faq: {
     badge: "FAQ's",
