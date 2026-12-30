@@ -166,7 +166,7 @@ export const ar: Messages = {
     accent: "فريقنا",
     subtitle:
       "8 سنوات في بناء أنظمة ذكاء اصطناعي وبرمجيات في بيئات الإنتاج، منها أنظمة لصالح Mercedes-Benz وSiemens. فائز بتحدي Microsoft x 42 Wolfsburg Code Challenge. العربية · الإنجليزية · الفرنسية · الألمانية.",
-    founderRole: "المؤسس · مهندس ذكاء اصطناعي · قائد تقني سابق في ButterflAI",
+    founderRole: "المؤسس · استراتيجية وهندسة الذكاء الاصطناعي",
   },
   work: {
     title: "خبرة",

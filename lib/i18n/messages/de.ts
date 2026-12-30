@@ -174,7 +174,7 @@ export const de: Messages = {
     accent: "Team",
     subtitle:
       "8 Jahre Entwicklung produktiver KI- und Softwaresysteme, u. a. für Mercedes-Benz und Siemens. Gewinner der Microsoft x 42 Wolfsburg Code Challenge. EN · FR · AR · DE.",
-    founderRole: "Gründer · KI-Ingenieur · Ehemaliger Tech Lead bei ButterflAI",
+    founderRole: "Gründer · KI-Strategie & Engineering",
   },
   work: {
     title: "Erfahrung",
