@@ -173,7 +173,7 @@ export const fr: Messages = {
     accent: "équipe",
     subtitle:
       "8 ans à construire des systèmes d'IA et des logiciels en production, notamment pour Mercedes-Benz et Siemens. Lauréat du Microsoft x 42 Wolfsburg Code Challenge. EN · FR · AR · DE.",
-    founderRole: "Fondateur · Principal AI Engineer · Ancien Tech Lead chez ButterflAI",
+    founderRole: "Fondateur · Ingénieur IA · Ancien Tech Lead chez ButterflAI",
   },
   work: {
     title: "Nos",
@@ -186,18 +186,21 @@ export const fr: Messages = {
     experience: [
       {
         name: "ButterflAI",
-        tag: "Tech Lead jusqu'en 2025",
-        description: "Direction technique chez ButterflAI jusqu'en décembre 2025.",
+        tag: "Tech Lead freelance, 2025",
+        description:
+          "Stratégie technique et développement d'une plateforme SaaS d'analyse de données basée sur l'IA.",
       },
       {
         name: "Mercedes-Benz",
-        tag: "Systèmes en production",
-        description: "Contribution à des systèmes d'IA et des logiciels en production pour Mercedes-Benz.",
+        tag: "Grand compte, 2021–2025",
+        description:
+          "Livraison de produits prêts pour la production pour Mercedes-Benz, en tant qu'ingénieur logiciel dans une société allemande.",
       },
       {
         name: "Siemens",
-        tag: "Systèmes en production",
-        description: "Contribution à des systèmes d'IA et des logiciels en production pour Siemens.",
+        tag: "Grand compte, 2021–2025",
+        description:
+          "Livraison de produits prêts pour la production pour Siemens, en tant qu'ingénieur logiciel dans une société allemande.",
       },
     ],
     items: {

@@ -173,7 +173,7 @@ export const de: Messages = {
     accent: "Team",
     subtitle:
       "8 Jahre Entwicklung produktiver KI- und Softwaresysteme, u. a. für Mercedes-Benz und Siemens. Gewinner der Microsoft x 42 Wolfsburg Code Challenge. EN · FR · AR · DE.",
-    founderRole: "Gründer · Principal AI Engineer · Ehemaliger Tech Lead bei ButterflAI",
+    founderRole: "Gründer · KI-Ingenieur · Ehemaliger Tech Lead bei ButterflAI",
   },
   work: {
     title: "Ausgewählte",
@@ -186,18 +186,21 @@ export const de: Messages = {
     experience: [
       {
         name: "ButterflAI",
-        tag: "Tech Lead bis 2025",
-        description: "Technische Leitung bei ButterflAI bis Dezember 2025.",
+        tag: "Freiberuflicher Tech Lead, 2025",
+        description:
+          "Technische Strategie und Entwicklung einer KI-gestützten SaaS-Plattform für Datenanalyse.",
       },
       {
         name: "Mercedes-Benz",
-        tag: "Produktive Systeme",
-        description: "Mitarbeit an produktiven KI- und Softwaresystemen für Mercedes-Benz.",
+        tag: "Konzernkunde, 2021–2025",
+        description:
+          "Entwicklung produktionsreifer Produkte für Mercedes-Benz, als Softwareentwickler bei einem deutschen Softwareunternehmen.",
       },
       {
         name: "Siemens",
-        tag: "Produktive Systeme",
-        description: "Mitarbeit an produktiven KI- und Softwaresystemen für Siemens.",
+        tag: "Konzernkunde, 2021–2025",
+        description:
+          "Entwicklung produktionsreifer Produkte für Siemens, als Softwareentwickler bei einem deutschen Softwareunternehmen.",
       },
     ],
     items: {

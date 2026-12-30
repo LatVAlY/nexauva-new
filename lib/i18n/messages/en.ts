@@ -166,7 +166,7 @@ export const en = {
     accent: "Team",
     subtitle:
       "8 years building production AI and software, incl. systems for Mercedes-Benz and Siemens. Microsoft x 42 Wolfsburg Code Challenge winner. EN · FR · AR · DE.",
-    founderRole: "Founder · Principal AI Engineer · Former Tech Lead at ButterflAI",
+    founderRole: "Founder · AI Engineer · Former Tech Lead at ButterflAI",
   },
   work: {
     title: "Selected",
@@ -179,18 +179,21 @@ export const en = {
     experience: [
       {
         name: "ButterflAI",
-        tag: "Tech Lead until 2025",
-        description: "Led engineering at ButterflAI until December 2025.",
+        tag: "Freelance Tech Lead, 2025",
+        description:
+          "Led technical strategy and development of an AI-powered SaaS platform for data analytics.",
       },
       {
         name: "Mercedes-Benz",
-        tag: "Production systems",
-        description: "Worked on production AI and software systems for Mercedes-Benz.",
+        tag: "Enterprise client, 2021–2025",
+        description:
+          "Delivered production-ready products for Mercedes-Benz, as a software engineer at a German software company.",
       },
       {
         name: "Siemens",
-        tag: "Production systems",
-        description: "Worked on production AI and software systems for Siemens.",
+        tag: "Enterprise client, 2021–2025",
+        description:
+          "Delivered production-ready products for Siemens, as a software engineer at a German software company.",
       },
     ],
     items: {
