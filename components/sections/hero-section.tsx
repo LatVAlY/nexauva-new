@@ -30,13 +30,10 @@ export function HeroSection() {
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1], delay: 0.05 }}
-            className="text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-light leading-tight mb-6"
+            className="text-4xl sm:text-6xl lg:text-7xl font-light leading-tight mb-6 text-balance"
           >
-            <span className="text-balance font-bold">Nexauva</span>
-            <br />
-            <span className="font-serif italic text-muted-foreground text-5xl sm:text-6xl">
-              {t.hero.tagline}
-            </span>
+            {t.hero.title}{" "}
+            <span className="font-serif italic text-muted-foreground">{t.hero.accent}</span>
           </motion.h1>
 
           {/* Subheading */}
@@ -54,7 +51,7 @@ export function HeroSection() {
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1], delay: 0.25 }}
-            className="flex items-center justify-center gap-4 mb-12"
+            className="flex flex-col items-center justify-center gap-4 mb-12"
           >
             <GlowButton
               href="https://calendly.com/hello-nexauva/30min"
@@ -64,6 +61,7 @@ export function HeroSection() {
               <span>{t.hero.cta}</span>
               <ArrowRight className="w-4 h-4 rtl:rotate-180" />
             </GlowButton>
+            <p className="text-sm text-muted-foreground">{t.hero.languages}</p>
           </motion.div>
 
           <motion.div

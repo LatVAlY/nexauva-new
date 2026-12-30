@@ -16,10 +16,12 @@ export const en = {
     operating: "Operating in Qatar & Algeria",
   },
   hero: {
-    tagline: "The AI engineer who builds, not just advises",
+    title: "Turn AI into results",
+    accent: "your team actually uses.",
     subtitle:
-      "AI consulting from strategy to working software. Remote or on-site, in English, French, German and Arabic.",
+      "AI strategy, audits and hands-on AI builds from an engineer with 8 years of production experience, including systems for Mercedes-Benz and Siemens.",
     cta: "Book a free 30-min call",
+    languages: "English, French, German, Arabic",
     scroll: "Scroll to features",
   },
   features: {
