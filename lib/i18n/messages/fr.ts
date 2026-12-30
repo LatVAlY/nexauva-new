@@ -203,7 +203,6 @@ export const fr: Messages = {
     reach: {
       tag: "Au fil de mon parcours",
       name: "Plus de 13 entreprises",
-      industries: "Automobile · Robotique · Logiciels & IT · Analyse de données",
       description:
         "De la start-up au grand groupe international, j'ai aidé des entreprises à transformer leurs idées en logiciels opérationnels.",
     },

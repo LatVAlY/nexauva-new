@@ -196,7 +196,6 @@ export const en = {
     reach: {
       tag: "Across my career",
       name: "13+ companies",
-      industries: "Automotive · Robotics · Software & IT · Data analytics",
       description:
         "From startups to global corporations, I have helped companies turn ideas into working software.",
     },
