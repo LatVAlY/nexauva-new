@@ -170,13 +170,9 @@ export const en = {
     founderRole: "Founder · AI Engineer · Former Tech Lead at ButterflAI",
   },
   work: {
-    title: "Selected",
-    accent: "Work",
-    subtitle:
-      "Experience and products: enterprise systems, and apps we designed, built and shipped ourselves.",
-    visit: "Take a look",
-    experienceTitle: "Enterprise experience",
-    productsTitle: "Our own products",
+    title: "Enterprise",
+    accent: "Experience",
+    subtitle: "AI and software systems, built for production.",
     experience: [
       {
         name: "ButterflAI",
@@ -197,23 +193,6 @@ export const en = {
           "Delivered production-ready products for Siemens, as a software engineer at a German software company.",
       },
     ],
-    items: {
-      rechnungfix: {
-        tag: "SaaS · Germany",
-        description:
-          "E-invoicing software for small businesses and trades: create XRechnung and ZUGFeRD invoices, and check incoming ones for free.",
-      },
-      mycaisse: {
-        tag: "Web & mobile app",
-        description:
-          "A cash register app for small businesses and teams that handle cash daily: who spent what, what is left, and exports for the accountant.",
-      },
-      bonuzo: {
-        tag: "SaaS · Germany",
-        description:
-          "Digital loyalty stamp cards for small businesses: customers collect stamps on their phone, and merchants run their own program.",
-      },
-    },
   },
   faq: {
     badge: "FAQ's",
