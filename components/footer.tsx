@@ -12,7 +12,7 @@ export function Footer() {
     { href: locale === "en" ? "/about" : `/${locale}#team`, label: t.nav.about },
     { href: locale === "en" ? "/services" : `/${locale}#offers`, label: t.nav.services },
     { href: localizedHref(locale, "/contact"), label: t.nav.contact },
-    { href: "/terms", label: t.footer.imprint },
+    { href: locale === "de" ? "/impressum" : "/en/imprint", label: t.footer.imprint },
     { href: "/privacy", label: t.footer.privacy },
   ];
 
