@@ -12,7 +12,7 @@ export function WorkSection() {
   const projects: { name: string; href?: string; tag: string; description: string }[] = [
     { name: "RechnungFix", href: "https://getrechnungfix.de", ...rechnungfix },
     { name: "MyCaisse", href: "https://mycaisse.org", ...mycaisse },
-    { name: "Bonuzo", ...bonuzo },
+    { name: "Bonuzo", href: "https://www.joinbonuzo.com/en/", ...bonuzo },
   ]
 
   return (
