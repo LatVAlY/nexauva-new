@@ -137,7 +137,7 @@ export default function ServicesPage() {
             </Button>
           </Card>
           <p className="mt-12 text-sm text-muted-foreground">
-            GDPR-aware by design. Your data stays in your systems.
+            GDPR-aware by design. You decide where your data is processed.
           </p>
         </div>
       </div>
