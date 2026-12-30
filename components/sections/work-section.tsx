@@ -27,6 +27,13 @@ export function WorkSection() {
               <p className="text-muted-foreground text-sm leading-relaxed">{item.description}</p>
             </Card>
           ))}
+          <Card className="p-8 bg-card/50 backdrop-blur-sm border-white/25 md:col-span-3 md:grid md:grid-cols-2 md:items-center md:gap-8">
+            <div>
+              <p className="text-sm text-muted-foreground mb-2">{t.work.reach.tag}</p>
+              <h3 className="text-3xl font-light">{t.work.reach.name}</h3>
+            </div>
+            <p className="text-muted-foreground text-sm leading-relaxed">{t.work.reach.description}</p>
+          </Card>
         </div>
       </div>
     </section>

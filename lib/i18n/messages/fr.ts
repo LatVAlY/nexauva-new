@@ -200,6 +200,12 @@ export const fr: Messages = {
           "Livraison de produits prêts pour la production pour Siemens, en tant qu'ingénieur logiciel dans une société allemande.",
       },
     ],
+    reach: {
+      tag: "Au fil de mon parcours",
+      name: "Plus de 13 entreprises",
+      description:
+        "De la start-up au grand groupe international, j'ai aidé des entreprises à transformer leurs idées en logiciels opérationnels.",
+    },
   },
   faq: {
     badge: "FAQ",
