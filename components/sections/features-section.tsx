@@ -75,7 +75,7 @@ export function FeaturesSection() {
               {t.features.badge}
             </span>
           </div>
-          <h2 className="text-5xl md:text-6xl font-medium text-center mb-4">
+          <h2 className="text-4xl sm:text-5xl md:text-6xl font-medium text-center mb-4">
             <span className="text-foreground">{t.features.title} </span>
             <span className="font-serif italic text-muted-foreground">
               {t.features.accent}

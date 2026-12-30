@@ -23,9 +23,10 @@ export const fr: Messages = {
     operating: "Présence au Qatar et en Algérie",
   },
   hero: {
-    tagline: "Là où les idées rencontrent l'intelligence",
+    tagline: "L'ingénieur IA qui construit, pas seulement qui conseille",
     subtitle:
-      "Exploitez tout le potentiel de l'intelligence artificielle grâce à un accompagnement expert en infrastructure, intégration et conception de systèmes évolutifs",
+      "Ateliers IA, audits et Head of AI à temps partagé pour les entreprises d'Europe, d'Afrique du Nord et du Golfe.",
+    cta: "Réserver un appel gratuit de 30 min",
     scroll: "Voir les services",
   },
   features: {
@@ -112,63 +113,92 @@ export const fr: Messages = {
     ],
   },
   offers: {
-    title: "Trois façons de",
-    accent: "travailler ensemble",
-    subtitle: "Des offres claires au périmètre défini. Commencez par un atelier ou passez directement à l'audit.",
-    cta: "Discuter de cette offre",
-    priceNote: "Vous recevez un devis à prix fixe après un appel gratuit de 30 minutes.",
+    title: "Travailler",
+    accent: "avec moi",
+    subtitle:
+      "Trois façons claires de travailler ensemble. Une simple question ? Le conseil à l'heure est disponible à 200 €/heure.",
+    popular: "Le plus demandé",
+    hourly: { label: "Conseil à l'heure : 200 €/heure", oneHour: "Réserver 1 heure", fiveHours: "Forfait 5 heures (800 €)" },
     items: [
       {
         name: "Atelier IA",
-        duration: "1 jour",
+        price: "à partir de 2 500 €",
+        period: "1 jour",
         description:
-          "Votre direction ou votre équipe découvre, à partir de vos propres exemples, où l'IA est utile dans votre entreprise.",
+          "Pour les dirigeants et les équipes de 5 à 20 personnes : de « ce qui est possible » à un plan IA concret en une journée",
         features: [
-          "Pour les dirigeants ou des équipes entières",
-          "Travail pratique sur vos propres cas d'usage",
-          "Une sélection de cas d'usage pour commencer",
-          "Sur site ou à distance",
-          "En français, anglais, allemand ou arabe",
+          "Adapté à votre secteur et à vos outils",
+          "Pratique sur de vrais cas d'usage de votre entreprise",
+          "Liste priorisée des opportunités IA",
+          "Synthèse et prochaines étapes après l'atelier",
+          "Sur site ou à distance, en français, anglais, allemand ou arabe",
         ],
+        cta: "Réserver un atelier",
       },
       {
         name: "Audit IA",
-        duration: "2 semaines",
+        price: "à partir de 3 500 €",
+        period: "2 semaines",
         description:
-          "Nous examinons un service ou toute l'entreprise et vous montrons quels projets IA valent la peine d'être menés.",
+          "Où l'IA fait gagner du temps et de l'argent à votre entreprise, et où elle n'apporte rien",
         features: [
-          "Entretiens et analyse des processus",
-          "Revue de vos données, outils et systèmes",
-          "Cas d'usage classés par valeur et par effort",
-          "Risques et protection des données (RGPD)",
-          "Une feuille de route applicable",
+          "Entretiens avec vos équipes clés",
+          "Revue des processus et des données",
+          "Gains rapides et estimations du ROI",
+          "Recommandations d'outils et de prestataires",
+          "Feuille de route de mise en œuvre",
         ],
+        cta: "Démarrer un audit",
       },
       {
         name: "Head of AI à temps partagé",
-        duration: "mensuel",
-        description: "Une direction IA expérimentée pour votre entreprise, sans recruter à temps plein.",
+        price: "à partir de 1 500 €",
+        period: "par mois",
+        description:
+          "Stratégie IA, outils et mise en œuvre, sans recrutement à temps plein",
         features: [
-          "Stratégie IA et priorités",
-          "Choix des outils, modèles et prestataires",
-          "Accompagnement technique de votre équipe",
-          "Supervision des projets IA en cours",
-          "Points réguliers avec la direction",
+          "Stratégie et pilotage mensuels",
+          "Développement concret d'agents IA et d'automatisations",
+          "Formation des équipes et adoption de l'IA",
+          "Choix des prestataires et des outils",
+          "Accès direct à moi",
         ],
+        cta: "Réserver un appel",
       },
     ],
   },
   team: {
     title: "Notre",
     accent: "équipe",
-    subtitle: "Une équipe pluridisciplinaire qui réunit recherche en IA, ingénierie et design.",
-    founderRole: "Fondateur / Ingénieur machine learning",
+    subtitle:
+      "8 ans à construire des systèmes d'IA et des logiciels en production, notamment pour Mercedes-Benz et Siemens. Lauréat du Microsoft x 42 Wolfsburg Code Challenge. EN · FR · AR · DE.",
+    founderRole: "Fondateur · Tech Lead chez ButterflAI · Principal AI Engineer",
   },
   work: {
     title: "Nos",
     accent: "réalisations",
-    subtitle: "Des produits que nous avons conçus, développés et lancés nous-mêmes.",
+    subtitle:
+      "Expérience et produits : des systèmes pour de grands groupes et des applications que nous avons conçues, développées et lancées.",
     visit: "Découvrir",
+    experienceTitle: "Expérience en entreprise",
+    productsTitle: "Nos propres produits",
+    experience: [
+      {
+        name: "ButterflAI",
+        tag: "Tech Lead",
+        description: "Direction technique chez ButterflAI.",
+      },
+      {
+        name: "Mercedes-Benz",
+        tag: "Systèmes en production",
+        description: "Contribution à des systèmes d'IA et des logiciels en production pour Mercedes-Benz.",
+      },
+      {
+        name: "Siemens",
+        tag: "Systèmes en production",
+        description: "Contribution à des systèmes d'IA et des logiciels en production pour Siemens.",
+      },
+    ],
     items: {
       rechnungfix: {
         tag: "SaaS · Allemagne",

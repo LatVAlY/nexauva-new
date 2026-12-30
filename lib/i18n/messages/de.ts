@@ -23,9 +23,10 @@ export const de: Messages = {
     operating: "Tätig in Katar & Algerien",
   },
   hero: {
-    tagline: "Wo Ideen auf Intelligenz treffen",
+    tagline: "Der KI-Ingenieur, der baut und nicht nur berät",
     subtitle:
-      "Nutzen Sie das volle Potenzial künstlicher Intelligenz – mit fachkundiger Begleitung bei Infrastruktur, Integration und skalierbarer Systemarchitektur",
+      "KI-Workshops, KI-Audits und Fractional Head of AI für Unternehmen in Europa, Nordafrika und der Golfregion.",
+    cta: "Kostenloses 30-Minuten-Gespräch buchen",
     scroll: "Zu den Leistungen scrollen",
   },
   features: {
@@ -112,63 +113,92 @@ export const de: Messages = {
     ],
   },
   offers: {
-    title: "Drei Wege der",
-    accent: "Zusammenarbeit",
-    subtitle: "Klare Pakete mit festem Umfang. Starten Sie mit einem Workshop oder direkt mit einem Audit.",
-    cta: "Angebot besprechen",
-    priceNote: "Nach einem kostenlosen 30-minütigen Gespräch erhalten Sie ein Festpreisangebot.",
+    title: "Zusammenarbeit",
+    accent: "mit mir",
+    subtitle:
+      "Drei klare Wege der Zusammenarbeit. Nur eine kurze Frage? Beratung auf Stundenbasis gibt es für 200 € pro Stunde.",
+    popular: "Am beliebtesten",
+    hourly: { label: "Beratung auf Stundenbasis: 200 €/Stunde", oneHour: "1 Stunde buchen", fiveHours: "5-Stunden-Paket (800 €)" },
     items: [
       {
         name: "KI-Workshop",
-        duration: "1 Tag",
+        price: "ab 2.500 €",
+        period: "1 Tag",
         description:
-          "Ihre Führungsebene oder Ihr Team lernt an eigenen Beispielen, wo KI in Ihrem Unternehmen wirklich hilft.",
+          "Für Führungskräfte und Teams von 5 bis 20 Personen: an einem Tag von „Was ist möglich?“ zum konkreten KI-Plan",
         features: [
-          "Für Führungskräfte oder ganze Teams",
-          "Praktische Arbeit an Ihren eigenen Anwendungsfällen",
-          "Eine Auswahl an Anwendungsfällen für den Start",
-          "Vor Ort oder remote",
-          "Auf Deutsch, Englisch, Französisch oder Arabisch",
+          "Zugeschnitten auf Ihre Branche und Ihre Tools",
+          "Praktische Arbeit an echten Anwendungsfällen aus Ihrem Unternehmen",
+          "Priorisierte Liste Ihrer KI-Chancen",
+          "Zusammenfassung und nächste Schritte im Anschluss",
+          "Vor Ort oder remote, auf Deutsch, Englisch, Französisch oder Arabisch",
         ],
+        cta: "Workshop buchen",
       },
       {
         name: "KI-Audit",
-        duration: "2 Wochen",
+        price: "ab 3.500 €",
+        period: "2 Wochen",
         description:
-          "Wir untersuchen eine Abteilung oder das ganze Unternehmen und zeigen Ihnen, welche KI-Projekte sich lohnen.",
+          "Wo KI in Ihrem Unternehmen Zeit und Geld spart, und wo nicht",
         features: [
-          "Interviews und Analyse der Abläufe",
-          "Prüfung Ihrer Daten, Werkzeuge und Systeme",
-          "Anwendungsfälle, priorisiert nach Nutzen und Aufwand",
-          "Risiken und Datenschutz (DSGVO)",
-          "Eine umsetzbare Roadmap",
+          "Interviews mit Ihren wichtigsten Teams",
+          "Prüfung von Prozessen und Daten",
+          "Quick Wins und ROI-Schätzungen",
+          "Empfehlungen zu Tools und Anbietern",
+          "Roadmap für die Umsetzung",
         ],
+        cta: "Audit starten",
       },
       {
         name: "Fractional Head of AI",
-        duration: "monatlich",
-        description: "Erfahrene KI-Führung für Ihr Unternehmen, ohne eine Vollzeitstelle zu besetzen.",
+        price: "ab 1.500 €",
+        period: "pro Monat",
+        description:
+          "KI-Strategie, Tools und Umsetzung, ohne eine Vollzeitstelle zu besetzen",
         features: [
-          "KI-Strategie und Prioritäten",
-          "Auswahl von Werkzeugen, Modellen und Anbietern",
-          "Fachliche Begleitung Ihres Teams",
-          "Steuerung laufender KI-Projekte",
-          "Regelmäßige Updates für die Geschäftsführung",
+          "Monatliche Strategie und Steuerung",
+          "Praktische Entwicklung von KI-Agenten und Automatisierungen",
+          "Schulung Ihres Teams und Einführung von KI",
+          "Auswahl von Anbietern und Tools",
+          "Direkter Draht zu mir",
         ],
+        cta: "Gespräch buchen",
       },
     ],
   },
   team: {
     title: "Unser",
     accent: "Team",
-    subtitle: "Ein interdisziplinäres Team, das KI-Forschung, Entwicklung und Design verbindet.",
-    founderRole: "Gründer / Machine Learning Engineer",
+    subtitle:
+      "8 Jahre Entwicklung produktiver KI- und Softwaresysteme, u. a. für Mercedes-Benz und Siemens. Gewinner der Microsoft x 42 Wolfsburg Code Challenge. EN · FR · AR · DE.",
+    founderRole: "Gründer · Tech Lead bei ButterflAI · Principal AI Engineer",
   },
   work: {
     title: "Ausgewählte",
     accent: "Projekte",
-    subtitle: "Produkte, die wir selbst konzipiert, entwickelt und veröffentlicht haben.",
+    subtitle:
+      "Erfahrung und Produkte: Systeme für Konzerne und Apps, die wir selbst konzipiert, entwickelt und veröffentlicht haben.",
     visit: "Ansehen",
+    experienceTitle: "Erfahrung in Unternehmen",
+    productsTitle: "Eigene Produkte",
+    experience: [
+      {
+        name: "ButterflAI",
+        tag: "Tech Lead",
+        description: "Technische Leitung bei ButterflAI.",
+      },
+      {
+        name: "Mercedes-Benz",
+        tag: "Produktive Systeme",
+        description: "Mitarbeit an produktiven KI- und Softwaresystemen für Mercedes-Benz.",
+      },
+      {
+        name: "Siemens",
+        tag: "Produktive Systeme",
+        description: "Mitarbeit an produktiven KI- und Softwaresystemen für Siemens.",
+      },
+    ],
     items: {
       rechnungfix: {
         tag: "SaaS · Deutschland",

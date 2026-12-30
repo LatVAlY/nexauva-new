@@ -4,7 +4,8 @@ import { Card } from "@/components/ui/card"
 import { ArrowUpRight } from "lucide-react"
 import { useLocale } from "@/components/locale-provider"
 
-// Our own products only, with no quotes or numbers we can't back up.
+// Employment and enterprise experience is listed separately from our own products.
+// No quotes or numbers we can't back up.
 export function WorkSection() {
   const { t } = useLocale()
   const { rechnungfix, mycaisse, bonuzo, djazairi } = t.work.items
@@ -25,12 +26,26 @@ export function WorkSection() {
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">{t.work.subtitle}</p>
         </div>
 
+        <h3 className="max-w-5xl mx-auto mb-6 text-xl font-medium">{t.work.experienceTitle}</h3>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto mb-16">
+          {t.work.experience.map((item) => (
+            <Card key={item.name} className="p-8 bg-card/50 backdrop-blur-sm border-white/25">
+              <div>
+                <p className="text-sm text-muted-foreground mb-2">{item.tag}</p>
+                <h4 className="text-3xl font-light">{item.name}</h4>
+              </div>
+              <p className="text-muted-foreground text-sm leading-relaxed">{item.description}</p>
+            </Card>
+          ))}
+        </div>
+
+        <h3 className="max-w-5xl mx-auto mb-6 text-xl font-medium">{t.work.productsTitle}</h3>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
           {projects.map((project) => (
             <Card key={project.name} className="p-8 bg-card/50 backdrop-blur-sm border-border">
               <div>
                 <p className="text-sm text-muted-foreground mb-2">{project.tag}</p>
-                <h3 className="text-2xl font-medium">{project.name}</h3>
+                <h4 className="text-2xl font-medium">{project.name}</h4>
               </div>
               <p className="text-muted-foreground text-sm leading-relaxed flex-1">{project.description}</p>
               {project.href && (

@@ -16,9 +16,10 @@ export const en = {
     operating: "Operating in Qatar & Algeria",
   },
   hero: {
-    tagline: "Where Ideas Meet Intelligence",
+    tagline: "The AI engineer who builds, not just advises",
     subtitle:
-      "Unlock the full potential of Artificial Intelligence with expert guidance in infrastructure, integration, and scalable system design",
+      "AI workshops, audits and Fractional Head of AI for companies in Europe, North Africa and the Gulf.",
+    cta: "Book a free 30-min call",
     scroll: "Scroll to features",
   },
   features: {
@@ -105,61 +106,92 @@ export const en = {
     ],
   },
   offers: {
-    title: "Three Ways to",
-    accent: "Work Together",
-    subtitle: "Clear packages with a defined scope. Start with a workshop, or go straight to an audit.",
-    cta: "Discuss this offer",
-    priceNote: "You get a fixed quote after a free 30-minute call.",
+    title: "Work",
+    accent: "With Me",
+    subtitle:
+      "Three clear ways to work together. Prefer a quick question? Hourly consulting is available at €200/hour.",
+    popular: "Most Popular",
+    hourly: { label: "Hourly consulting: €200/hour", oneHour: "Book 1 hour", fiveHours: "5-hour package (€800)" },
     items: [
       {
         name: "AI Workshop",
-        duration: "1 day",
-        description: "Your leadership or your team learns where AI helps in your business, using your own examples.",
+        price: "from €2,500",
+        period: "1 day",
+        description:
+          "For leadership and teams of 5–20: from “what is possible” to a concrete AI plan in one day",
         features: [
-          "For executives or whole teams",
-          "Hands-on work on your own use cases",
-          "A shortlist of use cases to start with",
-          "On site or remote",
-          "In English, German, French or Arabic",
+          "Tailored to your industry and tools",
+          "Hands-on with real use cases from your company",
+          "Prioritised list of AI opportunities",
+          "Follow-up summary and next steps",
+          "On-site or remote, in English, German, French or Arabic",
         ],
+        cta: "Book a Workshop",
       },
       {
         name: "AI Audit",
-        duration: "2 weeks",
-        description: "We examine a department or the whole company and show you which AI projects are worth doing.",
+        price: "from €3,500",
+        period: "2 weeks",
+        description:
+          "Where AI saves time and money in your company, and where it doesn't",
         features: [
-          "Interviews and workflow analysis",
-          "Review of your data, tools and systems",
-          "Use cases ranked by value and effort",
-          "Risks and data protection (GDPR)",
-          "A roadmap you can act on",
+          "Interviews with your key teams",
+          "Process and data review",
+          "Quick wins and ROI estimates",
+          "Tool and vendor recommendations",
+          "Implementation roadmap",
         ],
+        cta: "Start an Audit",
       },
       {
         name: "Fractional Head of AI",
-        duration: "monthly",
-        description: "Senior AI leadership for your company, without hiring a full-time executive.",
+        price: "from €1,500",
+        period: "per month",
+        description:
+          "AI strategy, tools and implementation, without a full-time hire",
         features: [
-          "AI strategy and priorities",
-          "Choice of tools, models and vendors",
-          "Technical guidance for your team",
-          "Oversight of ongoing AI projects",
-          "Regular updates for management",
+          "Monthly strategy and steering",
+          "Hands-on build of AI agents and automations",
+          "Team training and AI adoption",
+          "Vendor and tool selection",
+          "Direct access to me",
         ],
+        cta: "Book a Call",
       },
     ],
   },
   team: {
     title: "Our",
     accent: "Team",
-    subtitle: "A multidisciplinary team blending AI research, engineering, and design.",
-    founderRole: "Founder / Machine learning Engineer",
+    subtitle:
+      "8 years building production AI and software, incl. systems for Mercedes-Benz and Siemens. Microsoft x 42 Wolfsburg Code Challenge winner. EN · FR · AR · DE.",
+    founderRole: "Founder · Tech Lead at ButterflAI · Principal AI Engineer",
   },
   work: {
     title: "Selected",
     accent: "Work",
-    subtitle: "Products we designed, built and shipped ourselves.",
+    subtitle:
+      "Experience and products: enterprise systems, and apps we designed, built and shipped ourselves.",
     visit: "Take a look",
+    experienceTitle: "Enterprise experience",
+    productsTitle: "Our own products",
+    experience: [
+      {
+        name: "ButterflAI",
+        tag: "Tech Lead",
+        description: "Leads engineering at ButterflAI.",
+      },
+      {
+        name: "Mercedes-Benz",
+        tag: "Production systems",
+        description: "Worked on production AI and software systems for Mercedes-Benz.",
+      },
+      {
+        name: "Siemens",
+        tag: "Production systems",
+        description: "Worked on production AI and software systems for Siemens.",
+      },
+    ],
     items: {
       rechnungfix: {
         tag: "SaaS · Germany",

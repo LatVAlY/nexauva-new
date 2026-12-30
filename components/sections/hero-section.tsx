@@ -9,7 +9,7 @@ import { useLocale } from "@/components/locale-provider";
 export function HeroSection() {
   const { t } = useLocale();
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-15">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20 pb-24">
       {/* Animated background elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-white/5 rounded-full blur-3xl animate-float" />
@@ -61,7 +61,7 @@ export function HeroSection() {
               ariaLabel={t.common.bookCallAria}
               className="bg-white/5 rounded-lg"
             >
-              <span>{t.common.bookCall}</span>
+              <span>{t.hero.cta}</span>
               <ArrowRight className="w-4 h-4 rtl:rotate-180" />
             </GlowButton>
           </motion.div>
