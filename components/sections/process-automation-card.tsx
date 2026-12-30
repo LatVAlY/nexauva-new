@@ -10,6 +10,7 @@ import {
   CartesianGrid,
   Tooltip,
 } from "recharts"
+import { useLocale } from "@/components/locale-provider"
 
 interface Row { name: string; manual: number; automated: number }
 
@@ -21,6 +22,8 @@ const initialData: Row[] = [
 ]
 
 export function ProcessAutomationCard() {
+  const { t } = useLocale()
+  const copy = t.features.automation
   const [data, setData] = useState<Row[]>(initialData)
   const [glow, setGlow] = useState(false)
 
@@ -73,11 +76,12 @@ export function ProcessAutomationCard() {
             {/* Screen Element with Animated Bar Chart */}
             <div className="border border-[rgb(16,19,28)] bg-gradient-to-b from-[rgb(16,19,28)] to-black rounded-xl shadow-[inset_0_2px_1px_0_rgba(207,231,255,0.15)] relative overflow-hidden z-10 h-64 flex items-center justify-center p-4">
               <div
+                dir="ltr"
                 className="w-full h-full transition-[filter] duration-500"
                 style={glow ? { filter: "drop-shadow(0 0 10px rgba(207,231,255,0.3))" } : undefined}
               >
                 <ResponsiveContainer width="100%" height="100%">
-                  <BarChart data={data} margin={{ top: 5, right: 10, left: 0, bottom: 0 }}>
+                  <BarChart data={data.map((r, i) => ({ ...r, name: copy.tasks[i] }))} margin={{ top: 5, right: 10, left: 0, bottom: 0 }}>
                     <CartesianGrid stroke={gridColor} strokeDasharray="3 3" />
                     <XAxis dataKey="name" interval={0} tick={{ fill: tickColor, fontSize: 10 }} tickLine={false} axisLine={{ stroke: gridColor }} />
                     <YAxis domain={[0, 45]} tick={{ fill: tickColor, fontSize: 10 }} tickLine={false} axisLine={{ stroke: gridColor }} />
@@ -87,8 +91,8 @@ export function ProcessAutomationCard() {
                       itemStyle={{ color: "#cfd8e3" }}
                       cursor={false}
                     />
-                    <Bar dataKey="manual" name="Manual Time (hours)" fill={manualFill} stroke={manualStroke} radius={[4,4,0,0]} isAnimationActive animationDuration={2500} animationEasing="ease-out" />
-                    <Bar dataKey="automated" name="Automated Time (hours)" fill={autoFill} stroke={autoStroke} radius={[4,4,0,0]} isAnimationActive animationDuration={2500} animationEasing="ease-out" />
+                    <Bar dataKey="manual" name={copy.manual} fill={manualFill} stroke={manualStroke} radius={[4,4,0,0]} isAnimationActive animationDuration={2500} animationEasing="ease-out" />
+                    <Bar dataKey="automated" name={copy.automated} fill={autoFill} stroke={autoStroke} radius={[4,4,0,0]} isAnimationActive animationDuration={2500} animationEasing="ease-out" />
                   </BarChart>
                 </ResponsiveContainer>
               </div>
@@ -99,8 +103,8 @@ export function ProcessAutomationCard() {
         {/* Text Container */}
         <div className="flex flex-col justify-center space-y-6 relative p-6">
           <div className="space-y-4">
-            <h3 className="text-3xl font-semibold leading-tight">Process Automation</h3>
-            <p className="text-muted-foreground text-base leading-relaxed">Robotic Process Automation (RPA) and intelligent workflow solutions that reduce manual tasks and optimize business processes.</p>
+            <h3 className="text-3xl font-semibold leading-tight">{copy.title}</h3>
+            <p className="text-muted-foreground text-base leading-relaxed">{copy.description}</p>
           </div>
           {/* Bottom Overlay Gradient */}
           <div className="absolute bottom-0 left-0 w-full h-1/3 bg-gradient-to-t from-[#04070d] to-transparent" />

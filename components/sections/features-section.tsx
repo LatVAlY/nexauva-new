@@ -1,60 +1,13 @@
 "use client";
 
-import { Card } from "@/components/ui/card";
-import {
-  Bot,
-  Building2,
-  BarChart3,
-  MessageSquare,
-  Target,
-  Zap,
-} from "lucide-react";
 import { useEffect } from "react";
 import { motion, type Variants } from "framer-motion";
+import { useLocale } from "@/components/locale-provider";
 import { CodeDemoCard } from "./code-demo-card";
 import { RealTimeIntelligenceCard } from "./real-time-intelligence-card";
 import { IntelligentAnalyticsCard } from "./intelligent-analytics-card";
 import { ProcessAutomationCard } from "./process-automation-card";
 import { RepetitiveTasksCard } from "./repetitive-tasks-card";
-
-const features = [
-  {
-    icon: Bot,
-    title: "AI Product Development",
-    description:
-      "Custom AI solutions built from the ground up, including recommendation systems, predictive analytics, computer vision applications, and natural language processing tools.",
-  },
-  {
-    icon: Building2,
-    title: "Enterprise Software Digitalization",
-    description:
-      "Comprehensive digital transformation of legacy systems, workflow automation, and enterprise-wide software integration solutions.",
-  },
-  {
-    icon: BarChart3,
-    title: "Intelligent Analytics",
-    description:
-      "Advanced data processing platforms that convert raw data into actionable insights through machine learning and statistical analysis.",
-  },
-  {
-    icon: MessageSquare,
-    title: "Conversational AI",
-    description:
-      "Sophisticated chatbots and virtual assistants that enhance customer service, streamline operations, and provide 24/7 support capabilities.",
-  },
-  {
-    icon: Target,
-    title: "Digital Strategy Consulting",
-    description:
-      "Strategic guidance on implementing AI technologies, digital transformation roadmaps, and innovation management frameworks.",
-  },
-  {
-    icon: Zap,
-    title: "Process Automation",
-    description:
-      "Robotic Process Automation (RPA) and intelligent workflow solutions that reduce manual tasks and optimize business processes.",
-  },
-];
 
 // Framer Motion variants
 const fadeUp: Variants = {
@@ -74,6 +27,7 @@ const containerStagger: Variants = {
 };
 
 export function FeaturesSection() {
+  const { t } = useLocale();
   useEffect(() => {
     const lines = document.querySelectorAll<HTMLElement>(".code-line");
     lines.forEach((line, index) => {
@@ -108,7 +62,7 @@ export function FeaturesSection() {
         <div className="text-center mb-16">
           <div className="inline-flex items-center bg-card border border-border rounded-full px-4 py-2 mb-8">
             <svg
-              className="w-4 h-4 text-muted-foreground mr-2"
+              className="w-4 h-4 text-muted-foreground me-2"
               fill="currentColor"
               viewBox="0 0 24 24"
             >
@@ -118,18 +72,17 @@ export function FeaturesSection() {
               <rect x="14" y="14" width="7" height="7" />
             </svg>
             <span className="text-xs font-medium text-muted-foreground uppercase tracking-wider">
-              FEATURES
+              {t.features.badge}
             </span>
           </div>
-          <h2 className="text-5xl md:text-6xl font-medium text-center mb-4">
-            <span className="text-foreground">Comprehensive AI & </span>
+          <h2 className="text-4xl sm:text-5xl md:text-6xl font-medium text-center mb-4">
+            <span className="text-foreground">{t.features.title} </span>
             <span className="font-serif italic text-muted-foreground">
-              Software Solutions
+              {t.features.accent}
             </span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            From AI product development to enterprise digitalization, we deliver
-            end-to-end solutions that transform your business
+            {t.features.subtitle}
           </p>
         </div>
 

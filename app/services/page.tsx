@@ -1,5 +1,6 @@
 import { Card } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
+import { OffersSection } from "@/components/sections/offers-section"
 import { Zap, Brain, Workflow, BarChart, Shield, Headphones, ArrowRight } from "lucide-react"
 
 const services = [
@@ -40,10 +41,10 @@ const services = [
   },
   {
     icon: Headphones,
-    title: "Dedicated Support & Training",
+    title: "Support & Handover",
     description:
-      "Get expert guidance every step of the way with our dedicated support team and comprehensive training programs.",
-    features: ["24/7 support", "Onboarding training", "Documentation", "Regular check-ins"],
+      "Get expert guidance every step of the way with clear documentation and a structured handover.",
+    features: ["Email support", "Structured handover", "Documentation", "Regular check-ins"],
   },
 ]
 
@@ -84,6 +85,8 @@ export default function ServicesPage() {
             </Card>
           ))}
         </div>
+
+        <OffersSection />
 
         {/* CTA Section */}
         <div className="text-center">

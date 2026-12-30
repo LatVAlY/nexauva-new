@@ -11,6 +11,7 @@ import {
   motion,
   wrap,
 } from "framer-motion";
+import { useLocale } from "@/components/locale-provider";
 
 const ParallaxText = ({
   children,
@@ -58,6 +59,7 @@ const ParallaxText = ({
   return (
     <div
       ref={containerRef}
+      dir="ltr"
       className="relative overflow-hidden py-8"
     >
       <motion.div
@@ -74,6 +76,7 @@ const ParallaxText = ({
 };
 
 export function IntegrationsSection() {
+  const { t } = useLocale();
   return (
     <section id="integrations" className="py-20 relative">
       <div className="absolute inset-0 border border-border/50 pointer-events-none rounded-full" />
@@ -83,24 +86,24 @@ export function IntegrationsSection() {
         <div className="text-center mb-16">
           <div className="inline-flex items-center px-4 py-2 rounded-full badge-bg mb-4 mx-auto max-w-fit">
             <svg
-              className="w-4 h-4 mr-2 icon-fill"
+              className="w-4 h-4 me-2 icon-fill"
               viewBox="0 0 24 24"
               fill="currentColor"
             >
               <path d="M12 2L2 7v10c0 5.55 3.84 9.74 9 11 5.16-1.26 9-5.45 9-11V7l-10-5z" />
             </svg>
             <p className="text-xs font-medium text-muted-foreground uppercase tracking-widest">
-              INTEGRATIONS
+              {t.integrations.badge}
             </p>
           </div>
           <h2 className="text-5xl md:text-6xl font-medium text-center mb-4">
-            <span className="text-foreground">Seamless </span>
+            <span className="text-foreground">{t.integrations.title} </span>
             <span className="font-serif italic text-muted-foreground">
-              Integrations
+              {t.integrations.accent}
             </span>
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Azure, OpenAI, LangGraph, vector databases, Kubernetes, Terraform, CI/CD, and more
+            {t.integrations.subtitle}
           </p>
         </div>
 
@@ -119,7 +122,7 @@ export function IntegrationsSection() {
               AZURE • OPENAI • LANGGRAPH • VECTOR DATABASES •
             </ParallaxText>
             <ParallaxText baseVelocity={8}>
-              KUBERNETES • TERRAFORM • CI/CD • DEPLOYEMENTS • PROGRAMMING • AUTOMATIONS •
+              KUBERNETES • TERRAFORM • CI/CD • DEPLOYMENTS • PROGRAMMING • AUTOMATIONS •
             </ParallaxText>
             <ParallaxText baseVelocity={-6}>
               AZURE • OPENAI • LANGGRAPH • VECTOR DATABASES • KUBERNETES • TERRAFORM • CI/CD • AND MORE •
@@ -133,8 +136,7 @@ export function IntegrationsSection() {
         {/* Quote */}
         <div className="text-center mt-16 opacity-70">
           <p className="text-lg text-muted-foreground italic max-w-2xl mx-auto">
-            "Our AI automation plugs into your stack to create a unified,
-            intelligent workflow"
+            &ldquo;{t.integrations.quote}&rdquo;
           </p>
         </div>
       </div>

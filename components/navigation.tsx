@@ -5,8 +5,12 @@ import Image from "next/image"
 import { useState, useEffect } from "react"
 import { Button } from "@/components/ui/button"
 import { Menu, X } from "lucide-react"
+import { useLocale } from "@/components/locale-provider"
+import { LanguageSwitcher } from "@/components/language-switcher"
+import { localizedHref } from "@/lib/i18n/config"
 
 export function Navigation() {
+  const { t, locale } = useLocale()
   const [isScrolled, setIsScrolled] = useState(false)
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
 
@@ -19,11 +23,10 @@ export function Navigation() {
   }, [])
 
   const navLinks = [
-    { href: "/about", label: "About Us" },
-    { href: "/services", label: "Services" },
-    // { href: "/#projects", label: "Projects" },
-    // { href: "/blog", label: "Blog" },
-    { href: "/#contact", label: "Contact" },
+    // About and Services only exist in English; other languages use the home page sections
+    { href: locale === "en" ? "/about" : `/${locale}#team`, label: t.nav.about },
+    { href: locale === "en" ? "/services" : `/${locale}#offers`, label: t.nav.services },
+    { href: localizedHref(locale, "/#contact"), label: t.nav.contact },
   ]
 
   return (
@@ -34,7 +37,7 @@ export function Navigation() {
     >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 lg:h-20">
-          <Link href="/" className="flex items-center gap-3 group">
+          <Link href={localizedHref(locale, "/")} className="flex items-center gap-3 group">
             <Image
               src="/logo-transparent-small.png"
               alt="nexauva logo"
@@ -59,15 +62,16 @@ export function Navigation() {
           </div>
 
           <div className="hidden lg:flex items-center gap-4">
+            <LanguageSwitcher />
             <Button variant="outline" size="sm" className="gap-2 bg-transparent" asChild>
               <a href="https://calendly.com/hello-nexauva/30min" target="_blank" rel="noopener noreferrer">
-                Get Started
+                {t.nav.getStarted}
               </a>
             </Button>
           </div>
 
           {/* Mobile Menu Button */}
-          <button onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)} className="lg:hidden p-2 text-foreground">
+          <button onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)} aria-label={t.common.menu} aria-expanded={isMobileMenuOpen} className="lg:hidden p-2 text-foreground">
             {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
         </div>
@@ -87,9 +91,10 @@ export function Navigation() {
                 {link.label}
               </Link>
             ))}
+            <LanguageSwitcher className="-ms-2" onNavigate={() => setIsMobileMenuOpen(false)} />
             <Button variant="outline" size="sm" className="w-full gap-2 mt-4 bg-transparent" asChild>
               <a href="https://calendly.com/hello-nexauva/30min" target="_blank" rel="noopener noreferrer">
-                Get Started
+                {t.nav.getStarted}
               </a>
             </Button>
           </div>

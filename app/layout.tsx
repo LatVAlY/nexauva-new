@@ -2,7 +2,7 @@ import type React from "react"
 import type { Metadata } from "next"
 import { GeistSans } from "geist/font/sans"
 import { GeistMono } from "geist/font/mono"
-import { Instrument_Serif } from "next/font/google"
+import { Instrument_Serif, Noto_Sans_Arabic } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import "./globals.css"
 import { Navigation } from "@/components/navigation"
@@ -10,6 +10,7 @@ import { Footer } from "@/components/footer"
 import { Suspense } from "react"
 import { BackToTop } from "@/components/ui/back-to-top"
 import { SpeedInsights } from "@vercel/speed-insights/next"
+import { LocaleProvider } from "@/components/locale-provider"
 import { PageTransition } from "@/components/page-transition"
 
 const instrumentSerif = Instrument_Serif({
@@ -17,6 +18,12 @@ const instrumentSerif = Instrument_Serif({
   style: "italic",
   subsets: ["latin"],
   variable: "--font-instrument-serif",
+})
+
+const notoSansArabic = Noto_Sans_Arabic({
+  subsets: ["arabic"],
+  variable: "--font-noto-arabic",
+  preload: false,
 })
 
 // Prefer a configured site URL for absolute social image links
@@ -65,13 +72,15 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark">
-      <body className={`font-sans ${GeistSans.variable} ${GeistMono.variable} ${instrumentSerif.variable} antialiased`}>
+      <body className={`font-sans ${GeistSans.variable} ${GeistMono.variable} ${instrumentSerif.variable} ${notoSansArabic.variable} antialiased`}>
         <Suspense fallback={<div>Loading...</div>}>
-          <Navigation />
-          <PageTransition>
-            {children}
-          </PageTransition>
-          <Footer />
+          <LocaleProvider>
+            <Navigation />
+            <PageTransition>
+              {children}
+            </PageTransition>
+            <Footer />
+          </LocaleProvider>
         </Suspense>
         <BackToTop />
         <Analytics />

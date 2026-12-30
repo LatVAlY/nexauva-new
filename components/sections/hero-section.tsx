@@ -4,10 +4,12 @@ import { ArrowRight } from "lucide-react";
 import { GlowButton } from "@/components/ui/glow-button";
 import { LinkedInIcon, XIcon } from "../icons/social";
 import { motion } from "framer-motion";
+import { useLocale } from "@/components/locale-provider";
 
 export function HeroSection() {
+  const { t } = useLocale();
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-15">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20 pb-24">
       {/* Animated background elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-white/5 rounded-full blur-3xl animate-float" />
@@ -33,7 +35,7 @@ export function HeroSection() {
             <span className="text-balance font-bold">Nexauva</span>
             <br />
             <span className="font-serif italic text-muted-foreground text-5xl sm:text-6xl">
-              Where Ideas Meet Intelligence
+              {t.hero.tagline}
             </span>
           </motion.h1>
 
@@ -44,8 +46,7 @@ export function HeroSection() {
             transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1], delay: 0.15 }}
             className="text-lg sm:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto"
           >
-            Unlock the full potential of Artificial Intelligence with expert
-            guidance in infrastructure, integration, and scalable system design
+            {t.hero.subtitle}
           </motion.p>
 
           {/* CTA Button - Framer-like Glow */}
@@ -57,11 +58,11 @@ export function HeroSection() {
           >
             <GlowButton
               href="https://calendly.com/hello-nexauva/30min"
-              ariaLabel="Book a free call on Calendly"
+              ariaLabel={t.common.bookCallAria}
               className="bg-white/5 rounded-lg"
             >
-              <span>Book A Free Call</span>
-              <ArrowRight className="w-4 h-4" />
+              <span>{t.hero.cta}</span>
+              <ArrowRight className="w-4 h-4 rtl:rotate-180" />
             </GlowButton>
           </motion.div>
 
@@ -97,7 +98,7 @@ export function HeroSection() {
       {/* Scroll indicator */}
       <a
         href="#features"
-        aria-label="Scroll to features"
+        aria-label={t.hero.scroll}
         className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce group focus:outline-none focus:ring-2 focus:ring-white/20 rounded-full"
       >
         <div className="w-6 h-10 rounded-full border-2 border-white/20 flex items-start justify-center p-2 group-hover:border-white/40">

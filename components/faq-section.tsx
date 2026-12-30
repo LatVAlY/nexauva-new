@@ -4,51 +4,11 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { MessageCircle, HelpCircle, ArrowUpRight } from "lucide-react";
 import Link from "next/link";
-
-const faqs = [
-  {
-    question: "What types of processes can you automate?",
-    answer:
-      "We specialize in automating repetitive workflows across operations, marketing, sales, and customer support using AI and custom logic.",
-  },
-  {
-    question: "Do I need technical knowledge to use your service?",
-    answer:
-      "Not at all. Our team handles the setup, integration, and optimization. You just focus on your goals — we'll automate the rest.",
-  },
-  {
-    question: "Can you integrate with our existing tools?",
-    answer:
-      "Yes! We support integrations with CRMs, project management tools, communication apps, and more — tailored to your stack.",
-  },
-  {
-    question: "How long does implementation take?",
-    answer:
-      "Most clients see their first automation live within 1–2 weeks, depending on complexity and the number of workflows.",
-  },
-  {
-    question: "Is your AI secure and compliant?",
-    answer:
-      "Absolutely. We use enterprise-grade security practices and ensure compliance with major data privacy standards like GDPR.",
-  },
-  {
-    question: "Do you build custom web and mobile apps?",
-    answer:
-      "Yes. We design and develop bespoke web and mobile applications aligned to your business goals, from MVPs to enterprise-grade products.",
-  },
-  {
-    question: "Can you deliver cloud-native and microservices architectures?",
-    answer:
-      "We architect scalable, cloud-native systems using containers, Kubernetes, and microservices to support growth and reliability.",
-  },
-  {
-    question: "Which clouds and technologies do you support?",
-    answer:
-      "We work across AWS, Azure, and GCP with modern stacks (TypeScript/Node.js, Python, GoLang, Flutter, React/Next.js, React Native, PostgreSQL) and CI/CD best practices.",
-  },
-];
+import { useLocale } from "@/components/locale-provider";
+import { localizedHref } from "@/lib/i18n/config";
 
 export default function FAQSection() {
+  const { t, locale } = useLocale();
   const [openIndex, setOpenIndex] = useState<number>(0);
 
   const toggleFAQ = (index: number) => {
@@ -97,7 +57,7 @@ export default function FAQSection() {
               className="text-xs uppercase tracking-wider font-medium"
               style={{ color: "rgb(213, 219, 230)" }}
             >
-              FAQ'S
+              {t.faq.badge}
             </span>
           </motion.div>
 
@@ -107,9 +67,9 @@ export default function FAQSection() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
           >
-             Frequently Asked 
-              <span className="font-serif italic text-muted-foreground pl-2">
-                Questions
+            {t.faq.title}{" "}
+              <span className="font-serif italic text-muted-foreground">
+                {t.faq.accent}
               </span>
           </motion.h2>
 
@@ -119,7 +79,7 @@ export default function FAQSection() {
             animate={{ opacity: 0.6 }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            Find quick answers to the most common support questions
+            {t.faq.subtitle}
           </motion.p>
         </motion.div>
 
@@ -164,17 +124,17 @@ export default function FAQSection() {
                 className="text-2xl font-medium mb-3"
                 style={{ color: "rgb(213, 219, 230)" }}
               >
-                Still Have Questions?
+                {t.faq.moreTitle}
               </h3>
               <p
                 className="text-base mb-8 opacity-60 leading-relaxed"
                 style={{ color: "rgb(213, 219, 230)" }}
               >
-                Still have questions? Feel free to get in touch with us today!
+                {t.faq.moreText}
               </p>
 
               <Link
-                href="/contact"
+                href={localizedHref(locale, "/contact")}
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-lg transition-all hover:scale-[1.02] active:scale-[0.98]"
                 style={{
                   background:
@@ -193,7 +153,7 @@ export default function FAQSection() {
                   className="text-sm font-medium opacity-80"
                   style={{ color: "rgb(255, 255, 255)" }}
                 >
-                  Ask A Question
+                  {t.faq.moreCta}
                 </span>
               </Link>
             </div>
@@ -206,7 +166,7 @@ export default function FAQSection() {
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.3 }}
           >
-            {faqs.map((faq, index) => (
+            {t.faq.items.map((faq, index) => (
               <motion.div
                 key={index}
                 className="relative rounded-xl overflow-hidden"
@@ -230,10 +190,10 @@ export default function FAQSection() {
 
                 <button
                   onClick={() => toggleFAQ(index)}
-                  className="w-full p-6 flex items-start justify-between text-left transition-all hover:bg-white/[0.02]"
+                  className="w-full p-6 flex items-start justify-between text-start transition-all hover:bg-white/[0.02]"
                 >
                   <span
-                    className="font-normal pr-6 text-base leading-relaxed"
+                    className="font-normal pe-6 text-base leading-relaxed"
                     style={{ color: "rgb(213, 219, 230)" }}
                   >
                     {faq.question}
