@@ -23,10 +23,12 @@ export const fr: Messages = {
     operating: "Présence au Qatar et en Algérie",
   },
   hero: {
-    tagline: "L'ingénieur IA qui construit, pas seulement qui conseille",
+    title: "Faites de l'IA des résultats",
+    accent: "que votre équipe utilise vraiment.",
     subtitle:
-      "Conseil en IA, de la stratégie au logiciel opérationnel. À distance ou sur site, en français, anglais, allemand et arabe.",
+      "Stratégie IA, audits et réalisation concrète par un ingénieur avec 8 ans d'expérience de systèmes en production, notamment pour Mercedes-Benz et Siemens.",
     cta: "Réserver un appel gratuit de 30 min",
+    languages: "Français, anglais, allemand, arabe",
     scroll: "Voir les services",
   },
   features: {

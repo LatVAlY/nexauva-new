@@ -23,10 +23,12 @@ export const de: Messages = {
     operating: "Tätig in Katar & Algerien",
   },
   hero: {
-    tagline: "Der KI-Ingenieur, der baut und nicht nur berät",
+    title: "KI-Ergebnisse,",
+    accent: "die Ihr Team wirklich nutzt.",
     subtitle:
-      "KI-Beratung von der Strategie bis zur fertigen Software. Remote oder vor Ort, auf Deutsch, Englisch, Französisch und Arabisch.",
+      "KI-Strategie, Audits und praktische KI-Umsetzung von einem Ingenieur mit 8 Jahren Erfahrung mit produktiven Systemen, unter anderem für Mercedes-Benz und Siemens.",
     cta: "Kostenloses 30-Minuten-Gespräch buchen",
+    languages: "Deutsch, Englisch, Französisch, Arabisch",
     scroll: "Zu den Leistungen scrollen",
   },
   features: {
