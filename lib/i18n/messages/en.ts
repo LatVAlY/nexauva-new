@@ -18,7 +18,7 @@ export const en = {
   hero: {
     tagline: "The AI engineer who builds, not just advises",
     subtitle:
-      "AI workshops, audits and ongoing AI partnership for companies in Europe, North Africa and the Gulf.",
+      "AI workshops, audits and ongoing advice for companies in French-speaking Europe, North Africa and the Gulf.",
     cta: "Book a free 30-min call",
     scroll: "Scroll to features",
   },
@@ -108,53 +108,54 @@ export const en = {
   offers: {
     title: "Work",
     accent: "With Me",
-    subtitle:
-      "Three clear ways to work together. Prefer a quick question? Hourly consulting is available at €200/hour.",
-    popular: "Most Popular",
+    subtitle: "Three clear packages with a fixed scope, so you know what you get and what it costs.",
+    highlight: "Good first step",
+    note:
+      "For business customers. Prices exclude VAT and travel. Projects in the Gulf, larger scopes, and prototypes or AI agents: price on request.",
     hourly: { label: "Hourly consulting: €200/hour", oneHour: "Book 1 hour", fiveHours: "5-hour package (€800)" },
     items: [
       {
         name: "AI Workshop",
-        price: "from €2,500",
-        period: "1 day",
+        price: "€2,500",
+        period: "1 day, up to 20 people",
         description:
-          "For leadership and teams of 5–20: from “what is possible” to a concrete AI plan in one day",
+          "Your leadership or team leaves with a shared understanding of AI and a concrete list of what to do first",
         features: [
-          "Tailored to your industry and tools",
-          "Hands-on with real use cases from your company",
+          "Preparation call, tailored to your industry and tools",
+          "Hands-on work with use cases from your company",
           "Prioritised list of AI opportunities",
-          "Follow-up summary and next steps",
-          "On-site or remote, in English, German, French or Arabic",
+          "Written summary and attendance record for your EU AI Act training files",
+          "On-site or remote, in English, French, German or Arabic",
         ],
         cta: "Book a Workshop",
       },
       {
         name: "AI Audit",
-        price: "from €3,500",
-        period: "2 weeks",
+        price: "€2,900",
+        period: "2 weeks, one department",
         description:
-          "Where AI saves time and money in your company, and where it doesn't",
+          "Find out where AI saves time and money, and where it isn't worth it, before you invest",
         features: [
-          "Interviews with your key teams",
-          "Process and data review",
-          "Quick wins and ROI estimates",
-          "Tool and vendor recommendations",
-          "Implementation roadmap",
+          "Interviews with your key people",
+          "Review of up to 3 processes, including data and tools",
+          "Estimated savings and cost for each use case",
+          "Vendor-neutral tool recommendations",
+          "Written report with a 90-day plan",
         ],
         cta: "Start an Audit",
       },
       {
         name: "AI Partner",
-        price: "from €1,500",
-        period: "per month",
+        price: "€1,500",
+        period: "per month, 1 day",
         description:
-          "AI strategy, tools and implementation, without a full-time hire",
+          "An experienced AI engineer at your side who keeps your AI projects on track",
         features: [
-          "Monthly strategy and steering",
-          "Hands-on build of AI agents and automations",
-          "Team training and AI adoption",
-          "Vendor and tool selection",
-          "Direct access to me",
+          "One day of work per month, planned in advance",
+          "Priorities and progress review",
+          "Review of architecture, tools and vendor offers",
+          "Coaching for your team",
+          "More days on request",
         ],
         cta: "Book a Call",
       },
@@ -207,11 +208,6 @@ export const en = {
         tag: "SaaS · Germany",
         description:
           "Digital loyalty stamp cards for small businesses: customers collect stamps on their phone, and merchants run their own program.",
-      },
-      djazairi: {
-        tag: "Website",
-        description:
-          "A recipe website for traditional and modern Algerian cooking, from couscous to sweets.",
       },
     },
   },

@@ -25,7 +25,7 @@ export const de: Messages = {
   hero: {
     tagline: "Der KI-Ingenieur, der baut und nicht nur berät",
     subtitle:
-      "KI-Workshops, KI-Audits und laufende KI-Partnerschaft für Unternehmen in Europa, Nordafrika und der Golfregion.",
+      "KI-Workshops, KI-Audits und laufende Beratung für Unternehmen im französischsprachigen Europa, in Nordafrika und der Golfregion.",
     cta: "Kostenloses 30-Minuten-Gespräch buchen",
     scroll: "Zu den Leistungen scrollen",
   },
@@ -115,53 +115,54 @@ export const de: Messages = {
   offers: {
     title: "Zusammenarbeit",
     accent: "mit mir",
-    subtitle:
-      "Drei klare Wege der Zusammenarbeit. Nur eine kurze Frage? Beratung auf Stundenbasis gibt es für 200 € pro Stunde.",
-    popular: "Am beliebtesten",
+    subtitle: "Drei klare Pakete mit festem Umfang. So wissen Sie, was Sie bekommen und was es kostet.",
+    highlight: "Guter Einstieg",
+    note:
+      "Angebot für Geschäftskunden. Preise zzgl. MwSt. und Reisekosten. Projekte in der Golfregion, größere Vorhaben sowie Prototypen und KI-Agenten: Preis auf Anfrage.",
     hourly: { label: "Beratung auf Stundenbasis: 200 €/Stunde", oneHour: "1 Stunde buchen", fiveHours: "5-Stunden-Paket (800 €)" },
     items: [
       {
         name: "KI-Workshop",
-        price: "ab 2.500 €",
-        period: "1 Tag",
+        price: "2.500 €",
+        period: "1 Tag, bis 20 Personen",
         description:
-          "Für Führungskräfte und Teams von 5 bis 20 Personen: an einem Tag von „Was ist möglich?“ zum konkreten KI-Plan",
+          "Ihre Führungsebene oder Ihr Team gewinnt ein gemeinsames Verständnis von KI und eine konkrete Liste der ersten Schritte",
         features: [
-          "Zugeschnitten auf Ihre Branche und Ihre Tools",
-          "Praktische Arbeit an echten Anwendungsfällen aus Ihrem Unternehmen",
+          "Vorgespräch, zugeschnitten auf Ihre Branche und Ihre Tools",
+          "Praktische Arbeit an Anwendungsfällen aus Ihrem Unternehmen",
           "Priorisierte Liste Ihrer KI-Chancen",
-          "Zusammenfassung und nächste Schritte im Anschluss",
+          "Schriftliche Zusammenfassung und Teilnahmenachweis für Ihre Schulungsunterlagen zur KI-Verordnung",
           "Vor Ort oder remote, auf Deutsch, Englisch, Französisch oder Arabisch",
         ],
         cta: "Workshop buchen",
       },
       {
         name: "KI-Audit",
-        price: "ab 3.500 €",
-        period: "2 Wochen",
+        price: "2.900 €",
+        period: "2 Wochen, eine Abteilung",
         description:
-          "Wo KI in Ihrem Unternehmen Zeit und Geld spart, und wo nicht",
+          "Erfahren Sie, wo KI Zeit und Geld spart und wo sie sich nicht lohnt, bevor Sie investieren",
         features: [
-          "Interviews mit Ihren wichtigsten Teams",
-          "Prüfung von Prozessen und Daten",
-          "Quick Wins und ROI-Schätzungen",
-          "Empfehlungen zu Tools und Anbietern",
-          "Roadmap für die Umsetzung",
+          "Interviews mit Ihren wichtigsten Ansprechpartnern",
+          "Prüfung von bis zu 3 Prozessen samt Daten und Tools",
+          "Geschätzte Einsparung und Kosten je Anwendungsfall",
+          "Anbieterneutrale Tool-Empfehlungen",
+          "Schriftlicher Bericht mit 90-Tage-Plan",
         ],
         cta: "Audit starten",
       },
       {
         name: "KI-Partner",
-        price: "ab 1.500 €",
-        period: "pro Monat",
+        price: "1.500 €",
+        period: "pro Monat, 1 Tag",
         description:
-          "KI-Strategie, Tools und Umsetzung, ohne eine Vollzeitstelle zu besetzen",
+          "Ein erfahrener KI-Ingenieur an Ihrer Seite, der Ihre KI-Projekte auf Kurs hält",
         features: [
-          "Monatliche Strategie und Steuerung",
-          "Praktische Entwicklung von KI-Agenten und Automatisierungen",
-          "Schulung Ihres Teams und Einführung von KI",
-          "Auswahl von Anbietern und Tools",
-          "Direkter Draht zu mir",
+          "Ein Arbeitstag pro Monat, im Voraus geplant",
+          "Überprüfung von Prioritäten und Fortschritt",
+          "Prüfung von Architektur, Tools und Anbieterangeboten",
+          "Coaching für Ihr Team",
+          "Weitere Tage auf Anfrage",
         ],
         cta: "Gespräch buchen",
       },
@@ -214,11 +215,6 @@ export const de: Messages = {
         tag: "SaaS · Deutschland",
         description:
           "Digitale Stempelkarten für kleine Unternehmen: Kunden sammeln Stempel auf dem Smartphone, Händler verwalten ihr eigenes Treueprogramm.",
-      },
-      djazairi: {
-        tag: "Website",
-        description:
-          "Eine Rezeptseite für traditionelle und moderne algerische Küche, von Couscous bis zu Süßspeisen.",
       },
     },
   },

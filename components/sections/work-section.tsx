@@ -8,12 +8,11 @@ import { useLocale } from "@/components/locale-provider"
 // No quotes or numbers we can't back up.
 export function WorkSection() {
   const { t } = useLocale()
-  const { rechnungfix, mycaisse, bonuzo, djazairi } = t.work.items
+  const { rechnungfix, mycaisse, bonuzo } = t.work.items
   const projects: { name: string; href?: string; tag: string; description: string }[] = [
     { name: "RechnungFix", href: "https://getrechnungfix.de", ...rechnungfix },
     { name: "MyCaisse", href: "https://mycaisse.org", ...mycaisse },
     { name: "Bonuzo", ...bonuzo },
-    { name: "Djazairi Kitchen", href: "https://www.djazairikitchen.com", ...djazairi },
   ]
 
   return (
@@ -40,7 +39,7 @@ export function WorkSection() {
         </div>
 
         <h3 className="max-w-5xl mx-auto mb-6 text-xl font-medium">{t.work.productsTitle}</h3>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
           {projects.map((project) => (
             <Card key={project.name} className="p-8 bg-card/50 backdrop-blur-sm border-border">
               <div>

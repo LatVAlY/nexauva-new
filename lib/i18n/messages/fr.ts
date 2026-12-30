@@ -25,7 +25,7 @@ export const fr: Messages = {
   hero: {
     tagline: "L'ingénieur IA qui construit, pas seulement qui conseille",
     subtitle:
-      "Ateliers IA, audits et partenariat IA continu pour les entreprises d'Europe, d'Afrique du Nord et du Golfe.",
+      "Ateliers IA, audits et accompagnement continu pour les entreprises d'Europe francophone, d'Afrique du Nord et du Golfe.",
     cta: "Réserver un appel gratuit de 30 min",
     scroll: "Voir les services",
   },
@@ -115,53 +115,54 @@ export const fr: Messages = {
   offers: {
     title: "Travailler",
     accent: "avec moi",
-    subtitle:
-      "Trois façons claires de travailler ensemble. Une simple question ? Le conseil à l'heure est disponible à 200 €/heure.",
-    popular: "Le plus demandé",
+    subtitle: "Trois offres claires au périmètre fixe : vous savez ce que vous obtenez et ce que cela coûte.",
+    highlight: "Bon point de départ",
+    note:
+      "Offres réservées aux entreprises. Prix hors taxes et hors frais de déplacement. Projets dans le Golfe, périmètres plus larges, prototypes et agents IA : prix sur demande.",
     hourly: { label: "Conseil à l'heure : 200 €/heure", oneHour: "Réserver 1 heure", fiveHours: "Forfait 5 heures (800 €)" },
     items: [
       {
         name: "Atelier IA",
-        price: "à partir de 2 500 €",
-        period: "1 jour",
+        price: "2 500 €",
+        period: "1 jour, jusqu'à 20 personnes",
         description:
-          "Pour les dirigeants et les équipes de 5 à 20 personnes : de « ce qui est possible » à un plan IA concret en une journée",
+          "Votre direction ou votre équipe repart avec une compréhension commune de l'IA et une liste concrète de premières actions",
         features: [
-          "Adapté à votre secteur et à vos outils",
-          "Pratique sur de vrais cas d'usage de votre entreprise",
+          "Appel de préparation, adapté à votre secteur et à vos outils",
+          "Pratique sur des cas d'usage de votre entreprise",
           "Liste priorisée des opportunités IA",
-          "Synthèse et prochaines étapes après l'atelier",
+          "Synthèse écrite et attestation de présence pour votre dossier de formation AI Act",
           "Sur site ou à distance, en français, anglais, allemand ou arabe",
         ],
         cta: "Réserver un atelier",
       },
       {
         name: "Audit IA",
-        price: "à partir de 3 500 €",
-        period: "2 semaines",
+        price: "2 900 €",
+        period: "2 semaines, un service",
         description:
-          "Où l'IA fait gagner du temps et de l'argent à votre entreprise, et où elle n'apporte rien",
+          "Sachez où l'IA fait gagner du temps et de l'argent, et où elle n'en vaut pas la peine, avant d'investir",
         features: [
-          "Entretiens avec vos équipes clés",
-          "Revue des processus et des données",
-          "Gains rapides et estimations du ROI",
-          "Recommandations d'outils et de prestataires",
-          "Feuille de route de mise en œuvre",
+          "Entretiens avec vos interlocuteurs clés",
+          "Revue de 3 processus maximum, données et outils compris",
+          "Gains et coûts estimés pour chaque cas d'usage",
+          "Recommandations d'outils neutres vis-à-vis des éditeurs",
+          "Rapport écrit avec un plan à 90 jours",
         ],
         cta: "Démarrer un audit",
       },
       {
         name: "Partenaire IA",
-        price: "à partir de 1 500 €",
-        period: "par mois",
+        price: "1 500 €",
+        period: "par mois, 1 jour",
         description:
-          "Stratégie IA, outils et mise en œuvre, sans recrutement à temps plein",
+          "Un ingénieur IA expérimenté à vos côtés pour garder vos projets IA sur les rails",
         features: [
-          "Stratégie et pilotage mensuels",
-          "Développement concret d'agents IA et d'automatisations",
-          "Formation des équipes et adoption de l'IA",
-          "Choix des prestataires et des outils",
-          "Accès direct à moi",
+          "Un jour de travail par mois, planifié à l'avance",
+          "Revue des priorités et de l'avancement",
+          "Revue de l'architecture, des outils et des offres prestataires",
+          "Coaching de votre équipe",
+          "Jours supplémentaires sur demande",
         ],
         cta: "Réserver un appel",
       },
@@ -214,11 +215,6 @@ export const fr: Messages = {
         tag: "SaaS · Allemagne",
         description:
           "Des cartes de fidélité numériques pour petites entreprises : les clients cumulent leurs tampons sur leur téléphone et les commerçants gèrent leur propre programme.",
-      },
-      djazairi: {
-        tag: "Site web",
-        description:
-          "Un site de recettes dédié à la cuisine algérienne traditionnelle et moderne, du couscous aux pâtisseries.",
       },
     },
   },

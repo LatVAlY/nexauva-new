@@ -9,8 +9,8 @@ const CALENDLY = "https://calendly.com/hello-nexauva/30min"
 const STRIPE_ONE_HOUR = "https://buy.stripe.com/bJeeVec1V8BA2kG1lu5Vu01"
 const STRIPE_FIVE_HOURS = "https://buy.stripe.com/eVqdRa4ztdVU4sOd4c5Vu00"
 
-// Index of the highlighted offer (AI Audit)
-const POPULAR = 1
+// Index of the highlighted offer (AI Workshop)
+const HIGHLIGHTED = 0
 
 export function OffersSection() {
   const { t } = useLocale()
@@ -29,12 +29,12 @@ export function OffersSection() {
             <Card
               key={offer.name}
               className={`relative p-8 bg-card/50 backdrop-blur-sm hover:bg-card/80 transition-all duration-300 ${
-                index === POPULAR ? "border-white/30" : "border-border"
+                index === HIGHLIGHTED ? "border-white/30" : "border-border"
               }`}
             >
-              {index === POPULAR && (
+              {index === HIGHLIGHTED && (
                 <span className="absolute -top-3 inset-x-0 mx-auto w-fit bg-white text-background px-4 py-1 rounded-full text-xs font-medium">
-                  {t.offers.popular}
+                  {t.offers.highlight}
                 </span>
               )}
               <div>
@@ -62,7 +62,8 @@ export function OffersSection() {
             </Card>
           ))}
         </div>
-        <p className="text-center text-sm text-muted-foreground mt-10">
+        <p className="text-center text-sm text-muted-foreground mt-10 max-w-3xl mx-auto leading-relaxed">{t.offers.note}</p>
+        <p className="text-center text-sm text-muted-foreground mt-4">
           {t.offers.hourly.label} ·{" "}
           <a href={STRIPE_ONE_HOUR} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">
             {t.offers.hourly.oneHour}

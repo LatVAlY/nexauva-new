@@ -44,7 +44,7 @@ const services = [
     title: "Dedicated Support & Training",
     description:
       "Get expert guidance every step of the way with our dedicated support team and comprehensive training programs.",
-    features: ["24/7 support", "Onboarding training", "Documentation", "Regular check-ins"],
+    features: ["Email support", "Onboarding training", "Documentation", "Regular check-ins"],
   },
 ]
 
