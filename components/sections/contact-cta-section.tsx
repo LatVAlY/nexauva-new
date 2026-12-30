@@ -1,35 +1,31 @@
 'use client'
-import { Instrument_Serif } from "next/font/google"
 import { GlowButton } from "../ui/glow-button"
 import { ArrowRight } from "lucide-react"
 import { LinkedInIcon, XIcon, CalendlyIcon } from "@/components/icons/social"
 import { motion } from "framer-motion"
-
-const instrumentSerif = Instrument_Serif({
-  subsets: ["latin"],
-  weight: "400",
-  style: ["italic"],
-})
+import { useLocale } from "@/components/locale-provider"
+import { localizedHref } from "@/lib/i18n/config"
 
 export function ContactCTASection() {
+  const { t, locale } = useLocale()
   return (
     <section id="contact" className="relative w-full p-12 flex items-center justify-center bg-black">
       <div className="w-full max-w-4xl flex flex-col items-center gap-8 relative z-10">
         {/* Tag */}
         <div className="flex items-center gap-2 px-4 py-1 bg-transparent rounded-full">
           <div className="w-2 h-1 tag-line"></div>
-          <p className="text-sm italic text-gray-300 m-0">Reach out anytime</p>
+          <p className="text-sm italic text-gray-300 m-0">{t.cta.tag}</p>
           <div className="w-2 h-1 tag-line-reverse"></div>
         </div>
 
         {/* Heading */}
         <h2 className="text-center text-4xl md:text-5xl font-medium leading-tight gradient-text">
-          Ready to Automate Smarter? Let’s{" "}
-          <span className={`${instrumentSerif.className} italic`}> Build Together</span>
+          {t.cta.title}{" "}
+          <span className="font-serif font-normal italic">{t.cta.accent}</span>
         </h2>
 
         {/* Paragraph */}
-        <p className="text-center text-gray-400 text-lg max-w-md">Schedule a Call and Begin Automating</p>
+        <p className="text-center text-gray-400 text-lg max-w-md">{t.cta.subtitle}</p>
 
         {/* Button */}
         <div className="relative inline-block group">
@@ -37,11 +33,11 @@ export function ContactCTASection() {
           <div className="pointer-events-none absolute inset-0 btn-stroke rounded-lg"></div>
           <GlowButton
             href="https://calendly.com/hello-nexauva/30min"
-            ariaLabel="Book a free call on Calendly"
+            ariaLabel={t.common.bookCallAria}
             className="bg-white/5 rounded-lg"
           >
-            <span>Book A Free Call</span>
-            <ArrowRight className="w-4 h-4" />
+            <span>{t.common.bookCall}</span>
+            <ArrowRight className="w-4 h-4 rtl:rotate-180" />
           </GlowButton>
         </div>
 
@@ -80,14 +76,14 @@ export function ContactCTASection() {
 
         {/* Email / Contact note */}
         <p className="text-center text-gray-400 text-sm m-0">
-          Prefer email?{" "}
+          {t.cta.preferEmail}{" "}
           <motion.a
-            href="/contact/#form"
+            href={localizedHref(locale, "/contact#form")}
             whileHover={{ x: 2, opacity: 1 }}
             whileTap={{ scale: 0.98 }}
             className="text-gray-300 underline underline-offset-4 decoration-white/20 hover:decoration-white/40"
           >
-            Reach us via the contact form
+            {t.cta.formLink}
           </motion.a>
         </p>
       </div>

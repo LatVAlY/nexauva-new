@@ -8,8 +8,11 @@ import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { Card } from "@/components/ui/card"
 import { ArrowRight } from "lucide-react"
+import { useLocale } from "@/components/locale-provider"
 
 export function ContactForm() {
+  const { t, isRtl } = useLocale()
+  const f = t.contact.form
   const [formData, setFormData] = useState({
     fullName: "",
     email: "",
@@ -46,6 +49,7 @@ export function ContactForm() {
   const showToast = (options: { title: string; description?: string; status?: "success" | "error" | "info"; duration?: number }) => {
     const container = createToastContainer()
     const toast = document.createElement("div")
+    toast.dir = isRtl ? "rtl" : "ltr"
     toast.style.padding = "12px 14px"
     toast.style.borderRadius = "8px"
     toast.style.color = options.status === "error" ? "#fff" : "#0f172a"
@@ -119,16 +123,16 @@ export function ContactForm() {
       }
 
       showToast({
-        title: "Message sent!",
-        description: "We'll get back to you soon.",
+        title: f.sentTitle,
+        description: f.sentText,
         status: "success",
         duration: 5000,
       })
       setFormData({ fullName: "", email: "", subject: "", message: "" })
     } catch (error: any) {
       showToast({
-        title: "An error occurred.",
-        description: `Unable to send message. Please try again. Details: ${error?.message || String(error)}`,
+        title: f.errorTitle,
+        description: `${f.errorText} (${error?.message || String(error)})`,
         status: "error",
         duration: 7000,
       })
@@ -149,7 +153,7 @@ export function ContactForm() {
       <form onSubmit={handleSubmit} className="space-y-6 contact-form">
         <div>
           <label htmlFor="fullName" className="block text-sm font-medium mb-2">
-            Full Name
+            {f.name}
           </label>
           <Input
             id="fullName"
@@ -164,7 +168,7 @@ export function ContactForm() {
 
         <div>
           <label htmlFor="email" className="block text-sm font-medium mb-2">
-            Email Address
+            {f.email}
           </label>
           <Input
             id="email"
@@ -179,7 +183,7 @@ export function ContactForm() {
 
         <div>
           <label htmlFor="subject" className="block text-sm font-medium mb-2">
-            Subject Of Interest
+            {f.subject}
           </label>
           <Input
             id="subject"
@@ -193,7 +197,7 @@ export function ContactForm() {
 
         <div>
           <label htmlFor="message" className="block text-sm font-medium mb-2">
-            How may we assist you?
+            {f.message}
           </label>
           <Textarea
             id="message"
@@ -212,8 +216,8 @@ export function ContactForm() {
           disabled={isSubmitting || !isFormValid()}
           aria-disabled={isSubmitting || !isFormValid()}
         >
-          {isSubmitting ? "Sending..." : "Send Your Message"}
-          <ArrowRight className="w-4 h-4" />
+          {isSubmitting ? f.sending : f.submit}
+          <ArrowRight className="w-4 h-4 rtl:rotate-180" />
         </Button>
       </form>
     </Card>

@@ -1,4 +1,6 @@
-import React from "react"
+"use client"
+
+import { useLocale } from "@/components/locale-provider"
 
 type Social = {
   twitter?: string
@@ -8,15 +10,13 @@ type Social = {
 
 type TeamMember = {
   name: string
-  role: string
   image: string
   socials: Social
 }
 
 const team: TeamMember[] = [
   {
-    name: "Abdefettah Latrache",
-    role: "Founder / Machine learning Engineer",
+    name: "Abdelfettah Latrache",
     image:
       "https://pbs.twimg.com/profile_images/1564466669459734528/5_2XCjie_400x400.jpg",
     socials: {
@@ -34,18 +34,17 @@ const team: TeamMember[] = [
 ]
 
 export function TeamSection() {
-  // Center the card if only one team member exists
-  const isSingle = team.length === 1;
+  const { t } = useLocale()
   return (
     <section id="team" className="py-20 lg:py-20 relative">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
          <div className="text-center mb-20">
           <h2 className="text-5xl lg:text-6xl font-light mb-6 text-balance">
-            Our  <span className="font-serif italic text-muted-foreground">Team</span>
+            {t.team.title} <span className="font-serif italic text-muted-foreground">{t.team.accent}</span>
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            A multidisciplinary team blending AI research, engineering, and design.
+            {t.team.subtitle}
           </p>
         </div>
         {/* Use a single centered column when there's only one card */}
@@ -57,13 +56,13 @@ export function TeamSection() {
             >
               <div className="relative profile-card bg-[#04070D] border border-[#D8E7F2]/10 rounded-[16px] shadow-[inset_0_2px_1px_0_rgba(207,231,255,0.12)] overflow-hidden">
                 {/* User Info */}
-                <div className="p-6 pl-28">
+                <div className="p-6 ps-28">
                   <div className="flex flex-col mb-4">
                     <p className="text-white font-semibold text-xl mb-1">{member.name}</p>
-                    <p className="text-gray-300 text-sm">{member.role}</p>
+                    <p className="text-gray-300 text-sm">{t.team.founderRole}</p>
                   </div>
                   {/* Social Icons */}
-                  <div className="flex space-x-2">
+                  <div className="flex gap-2">
                     {member.socials.twitter && (
                       <a
                         href={member.socials.twitter}
@@ -106,7 +105,7 @@ export function TeamSection() {
                   </div>
                 </div>
                 {/* Profile Picture */}
-                <div className="absolute top-6 left-6 w-20 h-20 rounded-lg overflow-hidden">
+                <div className="absolute top-6 start-6 w-20 h-20 rounded-lg overflow-hidden">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={member.image} alt={`${member.name} profile picture`} className="w-full h-full object-cover" />
                 </div>

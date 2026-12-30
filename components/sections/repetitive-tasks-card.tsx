@@ -1,8 +1,11 @@
 "use client"
 
 import { useEffect, useRef } from "react"
+import { useLocale } from "@/components/locale-provider"
 
 export function RepetitiveTasksCard() {
+  const { t } = useLocale()
+  const copy = t.features.repetitive
   const containerRef = useRef<HTMLDivElement | null>(null)
   const trackRef = useRef<HTMLDivElement | null>(null)
 
@@ -106,25 +109,25 @@ export function RepetitiveTasksCard() {
                     <svg className="w-5 h-5 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
                     </svg>
-                    <p className="text-sm font-medium text-gray-300 ml-3 flex-1 truncate">Social media post</p>
+                    <p className="text-sm font-medium text-gray-300 ms-3 flex-1 truncate">{copy.tasks[0]}</p>
                   </div>
                   <div className="carousel-item flex items-center bg-[#0a0f1a] rounded-lg p-3 h-16">
                     <svg className="w-5 h-5 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path>
                     </svg>
-                    <p className="text-sm font-medium text-gray-300 ml-3 flex-1 truncate">Employee Tracking</p>
+                    <p className="text-sm font-medium text-gray-300 ms-3 flex-1 truncate">{copy.tasks[1]}</p>
                   </div>
                   <div className="carousel-item flex items-center bg-[#0a0f1a] rounded-lg p-3 h-16">
                     <svg className="w-5 h-5 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
                     </svg>
-                    <p className="text-sm font-medium text-gray-300 ml-3 flex-1 truncate">Payment reminder</p>
+                    <p className="text-sm font-medium text-gray-300 ms-3 flex-1 truncate">{copy.tasks[2]}</p>
                   </div>
                   <div className="carousel-item flex items-center bg-[#0a0f1a] rounded-lg p-3 h-16">
                     <svg className="w-5 h-5 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"></path>
                     </svg>
-                    <p className="text-sm font-medium text-gray-300 ml-3 flex-1 truncate">Cost Management</p>
+                    <p className="text-sm font-medium text-gray-300 ms-3 flex-1 truncate">{copy.tasks[3]}</p>
                   </div>
                 </div>
               </div>
@@ -135,8 +138,8 @@ export function RepetitiveTasksCard() {
         {/* Text Container */}
         <div className="flex flex-col justify-center space-y-6 relative p-6">
           <div className="space-y-4">
-            <h3 className="text-3xl font-semibold leading-tight">Automate repetitive tasks</h3>
-            <p className="text-muted-foreground text-base leading-relaxed">We help you streamline internal operations by automating manual workflows</p>
+            <h3 className="text-3xl font-semibold leading-tight">{copy.title}</h3>
+            <p className="text-muted-foreground text-base leading-relaxed">{copy.description}</p>
           </div>
           {/* Bottom Overlay Gradient */}
           <div className="absolute bottom-0 left-0 w-full h-1/3 bg-gradient-to-t from-[#04070d] to-transparent" />

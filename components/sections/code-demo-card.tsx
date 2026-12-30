@@ -2,8 +2,11 @@
 
 import { useEffect, useRef, useState } from "react"
 import { motion } from "framer-motion"
+import { useLocale } from "@/components/locale-provider"
 
 export function CodeDemoCard() {
+  const { t } = useLocale()
+  const copy = t.features.code
   const codeContainerRef = useRef<HTMLDivElement>(null)
   const contentRef = useRef<HTMLDivElement>(null)
   const [delta, setDelta] = useState(0)
@@ -63,7 +66,7 @@ export function CodeDemoCard() {
     <div className="relative border border-[#d8e7f2]/10 rounded-2xl p-6 md:p-8 shadow-[inset_0_2px_1px_0_rgba(207,231,255,0.2)] overflow-hidden bg-gradient-to-b from-[#060910] to-[#04070d] h-full flex flex-col">
       <div className="grid grid-cols-1 gap-8 items-start">
         {/* Left: Code Editor */}
-        <div className="bg-black rounded-xl relative max-h-[500px]">
+        <div dir="ltr" className="bg-black rounded-xl relative max-h-[500px]">
           <div className="absolute inset-0 bg-[#10131c]/30 backdrop-blur-sm rounded-xl shadow-[inset_0_1px_1px_0_rgba(207,231,255,0.15)]" />
 
           {/* Top Bar */}
@@ -164,9 +167,9 @@ export function CodeDemoCard() {
         {/* Right Side Content */}
         <div className="flex flex-col justify-center space-y-6 relative">
           <div className="space-y-4">
-            <h3 className="text-3xl font-semibold leading-tight">Custom AI & Software Development</h3>
+            <h3 className="text-3xl font-semibold leading-tight">{copy.title}</h3>
             <p className="text-muted-foreground text-base leading-relaxed">
-              We create software solutions designed to meet your specific business requirements, featuring modern architecture and scalable technology stacks.
+              {copy.description}
             </p>
           </div>
         </div>

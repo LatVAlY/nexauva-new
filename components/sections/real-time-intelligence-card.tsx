@@ -1,8 +1,11 @@
 "use client"
 
 import { useState } from "react"
+import { useLocale } from "@/components/locale-provider"
 
 export function RealTimeIntelligenceCard() {
+  const { t } = useLocale()
+  const copy = t.features.intelligence
   const [loading, setLoading] = useState(false)
 
   const handleResearch = () => {
@@ -31,7 +34,7 @@ export function RealTimeIntelligenceCard() {
                   <svg className="w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
                   </svg>
-                  <p className="text-white text-sm font-medium flex-1">Research anything...</p>
+                  <p className="text-white text-sm font-medium flex-1">{copy.placeholder}</p>
                 </div>
                 <div className="h-px bg-gray-600 rounded-full" />
                 {/* Research Button */}
@@ -42,7 +45,7 @@ export function RealTimeIntelligenceCard() {
                   aria-live="polite"
                 >
                   <span className="text-gray-800 text-xs font-medium text-center block">
-                    {loading ? "Searching..." : "Research"}
+                    {loading ? copy.loading : copy.button}
                   </span>
                 </button>
               </div>
@@ -54,7 +57,7 @@ export function RealTimeIntelligenceCard() {
                   <svg className="w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
                   </svg>
-                  <p className="text-white text-xs flex-1">Software & App Industry</p>
+                  <p className="text-white text-xs flex-1">{copy.suggestions[0]}</p>
                   <svg className="w-4 h-4 text-gray-500 flex-shrink-0" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path d="M12.214 4.5H17.357V9.643H12.214V4.5ZM17.357 4.5L10.093 11.764C9.973 11.882 9.811 11.948 9.643 11.948C9.475 11.948 9.313 11.882 9.193 11.764L6.236 8.807C6.116 8.689 5.954 8.623 5.786 8.623C5.618 8.623 5.456 8.689 5.336 8.807L0.643 13.5H17.357V4.5Z" fill="transparent" stroke="rgb(194, 194, 194)" strokeLinecap="round" strokeLinejoin="round"/>
                   </svg>
@@ -64,7 +67,7 @@ export function RealTimeIntelligenceCard() {
                   <svg className="w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
                   </svg>
-                  <p className="text-white text-xs flex-1">UX & UI Design Industry</p>
+                  <p className="text-white text-xs flex-1">{copy.suggestions[1]}</p>
                   <svg className="w-4 h-4 text-gray-500 flex-shrink-0" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path d="M12.214 4.5H17.357V9.643H12.214V4.5ZM17.357 4.5L10.093 11.764C9.973 11.882 9.811 11.948 9.643 11.948C9.475 11.948 9.313 11.882 9.193 11.764L6.236 8.807C6.116 8.689 5.954 8.623 5.786 8.623C5.618 8.623 5.456 8.689 5.336 8.807L0.643 13.5H17.357V4.5Z" fill="transparent" stroke="rgb(194, 194, 194)" strokeLinecap="round" strokeLinejoin="round"/>
                   </svg>
@@ -74,7 +77,7 @@ export function RealTimeIntelligenceCard() {
                   <svg className="w-5 h-5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
                   </svg>
-                  <p className="text-white text-xs flex-1">High Converting Customer</p>
+                  <p className="text-white text-xs flex-1">{copy.suggestions[2]}</p>
                   <svg className="w-4 h-4 text-gray-500 flex-shrink-0" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path d="M12.214 4.5H17.357V9.643H12.214V4.5ZM17.357 4.5L10.093 11.764C9.973 11.882 9.811 11.948 9.643 11.948C9.475 11.948 9.313 11.882 9.193 11.764L6.236 8.807C6.116 8.689 5.954 8.623 5.786 8.623C5.618 8.623 5.456 8.689 5.336 8.807L0.643 13.5H17.357V4.5Z" fill="transparent" stroke="rgb(194, 194, 194)" strokeLinecap="round" strokeLinejoin="round"/>
                   </svg>
@@ -86,8 +89,8 @@ export function RealTimeIntelligenceCard() {
           {/* Text Container */}
           <div className="flex flex-col justify-center space-y-6 relative p-6">
             <div className="space-y-4">
-              <h3 className="text-3xl font-semibold leading-tight">Real-Time Intelligence</h3>
-              <p className="text-muted-foreground text-base leading-relaxed">Make smarter decisions with live data insights. Tap into real-time data</p>
+              <h3 className="text-3xl font-semibold leading-tight">{copy.title}</h3>
+              <p className="text-muted-foreground text-base leading-relaxed">{copy.description}</p>
             </div>
             {/* Bottom Overlay Gradient */}
             <div className="absolute bottom-0 left-0 w-full h-1/3 bg-gradient-to-t from-[#04070d] to-transparent" />

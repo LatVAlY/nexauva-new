@@ -1,5 +1,6 @@
 import { Card } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
+import { OffersSection } from "@/components/sections/offers-section"
 import { Zap, Brain, Workflow, BarChart, Shield, Headphones, ArrowRight } from "lucide-react"
 
 const services = [
@@ -84,6 +85,8 @@ export default function ServicesPage() {
             </Card>
           ))}
         </div>
+
+        <OffersSection />
 
         {/* CTA Section */}
         <div className="text-center">

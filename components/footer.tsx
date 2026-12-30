@@ -1,16 +1,19 @@
+"use client";
+
 import Link from "next/link";
-import { Linkedin, Twitter } from "lucide-react";
 import Image from "next/image";
 import { LinkedInIcon, XIcon } from "./icons/social";
+import { useLocale } from "@/components/locale-provider";
+import { localizedHref } from "@/lib/i18n/config";
 
 export function Footer() {
+  const { t, locale } = useLocale();
   const footerLinks = [
-    { href: "/#about", label: "About Us" },
-    { href: "/services", label: "Services" },
-    // { href: "/#projects", label: "Projects" },
-    { href: "/contact", label: "Contact" },
-    { href: "/terms", label: "Impressum" },
-    { href: "/privacy", label: "Privacy Policy" },
+    { href: locale === "en" ? "/about" : `/${locale}#team`, label: t.nav.about },
+    { href: locale === "en" ? "/services" : `/${locale}#offers`, label: t.nav.services },
+    { href: localizedHref(locale, "/contact"), label: t.nav.contact },
+    { href: "/terms", label: t.footer.imprint },
+    { href: "/privacy", label: t.footer.privacy },
   ];
 
   const socialLinks = [
@@ -27,7 +30,7 @@ export function Footer() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
         {/* Top Section */}
         <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-8 mb-12">
-          <Link href="/" className="flex items-center gap-3">
+          <Link href={localizedHref(locale, "/")} className="flex items-center gap-3">
             <Image
               src="/logo-transparent-small.png"
               alt="nexauva logo"
@@ -71,9 +74,9 @@ export function Footer() {
         <div className="flex flex-col lg:flex-row justify-between items-center gap-4 pt-8 border-t border-border text-sm text-muted-foreground">
           <p>© 2026 Nexauva</p>
           <div className="flex items-center gap-2">
-            <span>Headquarters in Germany</span>
+            <span>{t.footer.headquarters}</span>
             <span aria-hidden="true">·</span>
-            <span>Operating in Qatar &amp; Algeria</span>
+            <span>{t.footer.operating}</span>
           </div>
         </div>
       </div>
