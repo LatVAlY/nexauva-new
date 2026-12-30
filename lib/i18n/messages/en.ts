@@ -18,7 +18,7 @@ export const en = {
   hero: {
     tagline: "The AI engineer who builds, not just advises",
     subtitle:
-      "AI consulting from strategy to working software, for companies in French-speaking Europe, North Africa and the Gulf.",
+      "AI consulting from strategy to working software. Remote or on-site, in English, French, German and Arabic.",
     cta: "Book a free 30-min call",
     scroll: "Scroll to features",
   },

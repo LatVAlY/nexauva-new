@@ -25,7 +25,7 @@ export const fr: Messages = {
   hero: {
     tagline: "L'ingénieur IA qui construit, pas seulement qui conseille",
     subtitle:
-      "Conseil en IA, de la stratégie au logiciel opérationnel, pour les entreprises d'Europe francophone, d'Afrique du Nord et du Golfe.",
+      "Conseil en IA, de la stratégie au logiciel opérationnel. À distance ou sur site, en français, anglais, allemand et arabe.",
     cta: "Réserver un appel gratuit de 30 min",
     scroll: "Voir les services",
   },
