@@ -177,13 +177,9 @@ export const de: Messages = {
     founderRole: "Gründer · KI-Ingenieur · Ehemaliger Tech Lead bei ButterflAI",
   },
   work: {
-    title: "Ausgewählte",
-    accent: "Projekte",
-    subtitle:
-      "Erfahrung und Produkte: Systeme für Konzerne und Apps, die wir selbst konzipiert, entwickelt und veröffentlicht haben.",
-    visit: "Ansehen",
-    experienceTitle: "Erfahrung in Unternehmen",
-    productsTitle: "Eigene Produkte",
+    title: "Erfahrung",
+    accent: "in Unternehmen",
+    subtitle: "KI- und Softwaresysteme für den produktiven Einsatz.",
     experience: [
       {
         name: "ButterflAI",
@@ -204,23 +200,6 @@ export const de: Messages = {
           "Entwicklung produktionsreifer Produkte für Siemens, als Softwareentwickler bei einem deutschen Softwareunternehmen.",
       },
     ],
-    items: {
-      rechnungfix: {
-        tag: "SaaS · Deutschland",
-        description:
-          "E-Rechnungs-Software für kleine Unternehmen und Handwerksbetriebe: XRechnung und ZUGFeRD erstellen und eingehende Rechnungen kostenlos prüfen.",
-      },
-      mycaisse: {
-        tag: "Web- & Mobile-App",
-        description:
-          "Eine Kassen-App für kleine Unternehmen und Teams, die täglich mit Bargeld arbeiten: wer was ausgegeben hat, was übrig ist, und Exporte für die Buchhaltung.",
-      },
-      bonuzo: {
-        tag: "SaaS · Deutschland",
-        description:
-          "Digitale Stempelkarten für kleine Unternehmen: Kunden sammeln Stempel auf dem Smartphone, Händler verwalten ihr eigenes Treueprogramm.",
-      },
-    },
   },
   faq: {
     badge: "FAQ",

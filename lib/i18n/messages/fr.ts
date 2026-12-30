@@ -177,13 +177,9 @@ export const fr: Messages = {
     founderRole: "Fondateur · Ingénieur IA · Ancien Tech Lead chez ButterflAI",
   },
   work: {
-    title: "Nos",
-    accent: "réalisations",
-    subtitle:
-      "Expérience et produits : des systèmes pour de grands groupes et des applications que nous avons conçues, développées et lancées.",
-    visit: "Découvrir",
-    experienceTitle: "Expérience en entreprise",
-    productsTitle: "Nos propres produits",
+    title: "Expérience",
+    accent: "en entreprise",
+    subtitle: "Des systèmes d'IA et des logiciels conçus pour la production.",
     experience: [
       {
         name: "ButterflAI",
@@ -204,23 +200,6 @@ export const fr: Messages = {
           "Livraison de produits prêts pour la production pour Siemens, en tant qu'ingénieur logiciel dans une société allemande.",
       },
     ],
-    items: {
-      rechnungfix: {
-        tag: "SaaS · Allemagne",
-        description:
-          "Un logiciel de facturation électronique pour petites entreprises et artisans en Allemagne : créer des factures XRechnung et ZUGFeRD, et vérifier gratuitement celles reçues.",
-      },
-      mycaisse: {
-        tag: "Application web et mobile",
-        description:
-          "Une application de caisse pour les petites entreprises et les équipes qui manient des espèces chaque jour : qui dépense, combien il reste, et des exports pour la comptabilité.",
-      },
-      bonuzo: {
-        tag: "SaaS · Allemagne",
-        description:
-          "Des cartes de fidélité numériques pour petites entreprises : les clients cumulent leurs tampons sur leur téléphone et les commerçants gèrent leur propre programme.",
-      },
-    },
   },
   faq: {
     badge: "FAQ",
