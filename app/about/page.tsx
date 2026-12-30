@@ -1,4 +1,5 @@
 import { AboutSection } from "@/components/sections/about-section"
+import { TeamSection } from "@/components/sections/team-section"
 import { WorkSection } from "@/components/sections/work-section"
 
 export default function AboutPage() {
@@ -8,6 +9,7 @@ export default function AboutPage() {
         <h1 className="text-4xl lg:text-6xl font-light mb-12">About Us</h1>
       </div>
       <AboutSection />
+      <TeamSection />
       <WorkSection />
     </main>
   )
