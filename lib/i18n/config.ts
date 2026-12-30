@@ -20,7 +20,7 @@ export const localeNames: Record<Locale, string> = {
 }
 
 /** Pages that exist in every language. Everything else is English only. */
-const translatedPaths = ["/", "/contact"]
+const translatedPaths = ["/", "/about", "/contact"]
 
 function splitPath(pathname: string): { locale: Locale; path: string } {
   const [, first, ...rest] = pathname.split("/")
@@ -45,9 +45,9 @@ export function switchLocaleHref(pathname: string, target: Locale): string {
   return localizedHref(target, "/")
 }
 
-export function pageMetadata(locale: Locale, page: "home" | "contact"): Metadata {
+export function pageMetadata(locale: Locale, page: "home" | "about" | "contact"): Metadata {
   const { title, description } = messages[locale].meta[page]
-  const path = page === "home" ? "/" : "/contact"
+  const path = page === "home" ? "/" : `/${page}`
   const url = localizedHref(locale, path)
   const images = ["/meta-link-share.png"]
   return {

@@ -6,6 +6,10 @@ export const en = {
         "Nexauva is an AI consultancy: AI diagnostic, AI pilot, ongoing AI advisory, automation and custom software.",
     },
     contact: { title: "Contact – Nexauva", description: "Book a free call or send us a message." },
+    about: {
+      title: "About – Nexauva",
+      description: "Nexauva is led by Abdelfettah Latrache. You work directly with the engineer who builds your AI solution.",
+    },
   },
   common: { bookCall: "Book A Free Call", bookCallAria: "Book a free call on Calendly", language: "Language", menu: "Menu" },
   nav: { about: "About Us", services: "Services", contact: "Contact", getStarted: "Get Started" },
@@ -162,6 +166,15 @@ export const en = {
         ],
         cta: "Book a Call",
       },
+    ],
+  },
+  about: {
+    title: "You work directly with",
+    accent: "the engineer who builds it.",
+    paragraphs: [
+      "I'm Abdelfettah Latrache, founder of Nexauva. For 8 years I've built software and AI systems that run in production, including for Mercedes-Benz and Siemens.",
+      "I started Nexauva because many AI projects stop at the slides. I help you find where AI pays off, build the first solution and make sure your team uses it.",
+      "Based in Germany. Working in English, French, German and Arabic.",
     ],
   },
   team: {

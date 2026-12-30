@@ -9,7 +9,7 @@ import { localizedHref } from "@/lib/i18n/config";
 export function Footer() {
   const { t, locale } = useLocale();
   const footerLinks = [
-    { href: locale === "en" ? "/about" : `/${locale}#team`, label: t.nav.about },
+    { href: localizedHref(locale, "/about"), label: t.nav.about },
     { href: locale === "en" ? "/services" : `/${locale}#offers`, label: t.nav.services },
     { href: localizedHref(locale, "/contact"), label: t.nav.contact },
     { href: locale === "de" ? "/impressum" : "/en/imprint", label: t.footer.imprint },
