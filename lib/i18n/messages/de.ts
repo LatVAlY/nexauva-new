@@ -25,7 +25,7 @@ export const de: Messages = {
   hero: {
     tagline: "Der KI-Ingenieur, der baut und nicht nur berät",
     subtitle:
-      "KI-Beratung von der Strategie bis zur fertigen Software, für Unternehmen im französischsprachigen Europa, in Nordafrika und der Golfregion.",
+      "KI-Beratung von der Strategie bis zur fertigen Software. Remote oder vor Ort, auf Deutsch, Englisch, Französisch und Arabisch.",
     cta: "Kostenloses 30-Minuten-Gespräch buchen",
     scroll: "Zu den Leistungen scrollen",
   },
