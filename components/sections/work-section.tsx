@@ -31,6 +31,7 @@ export function WorkSection() {
             <div>
               <p className="text-sm text-muted-foreground mb-2">{t.work.reach.tag}</p>
               <h3 className="text-3xl font-light">{t.work.reach.name}</h3>
+              <p className="text-sm text-muted-foreground mt-3">{t.work.reach.industries}</p>
             </div>
             <p className="text-muted-foreground text-sm leading-relaxed">{t.work.reach.description}</p>
           </Card>

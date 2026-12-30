@@ -203,6 +203,7 @@ export const de: Messages = {
     reach: {
       tag: "In meiner Laufbahn",
       name: "Über 13 Unternehmen",
+      industries: "Automobil · Robotik · Software & IT · Datenanalyse",
       description:
         "Vom Start-up bis zum Weltkonzern: Ich habe Unternehmen geholfen, aus Ideen funktionierende Software zu machen.",
     },
