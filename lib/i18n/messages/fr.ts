@@ -5,7 +5,7 @@ export const fr: Messages = {
     home: {
       title: "Nexauva – Ateliers IA, audits IA et développement logiciel",
       description:
-        "Nexauva intègre l'IA dans votre entreprise : atelier IA, audit IA, Head of AI à temps partagé, automatisation et logiciels sur mesure.",
+        "Nexauva intègre l'IA dans votre entreprise : atelier IA, audit IA, partenariat IA continu, automatisation et logiciels sur mesure.",
     },
     contact: { title: "Contact – Nexauva", description: "Réservez un appel gratuit ou envoyez-nous un message." },
   },
@@ -25,7 +25,7 @@ export const fr: Messages = {
   hero: {
     tagline: "L'ingénieur IA qui construit, pas seulement qui conseille",
     subtitle:
-      "Ateliers IA, audits et Head of AI à temps partagé pour les entreprises d'Europe, d'Afrique du Nord et du Golfe.",
+      "Ateliers IA, audits et partenariat IA continu pour les entreprises d'Europe, d'Afrique du Nord et du Golfe.",
     cta: "Réserver un appel gratuit de 30 min",
     scroll: "Voir les services",
   },
@@ -151,7 +151,7 @@ export const fr: Messages = {
         cta: "Démarrer un audit",
       },
       {
-        name: "Head of AI à temps partagé",
+        name: "Partenaire IA",
         price: "à partir de 1 500 €",
         period: "par mois",
         description:

@@ -3,7 +3,7 @@ export const en = {
     home: {
       title: "Nexauva – Where Ideas Meet Intelligence",
       description:
-        "Nexauva delivers intelligent AI solutions: AI workshops, AI audits, fractional Head of AI, automation and custom software.",
+        "Nexauva delivers intelligent AI solutions: AI workshops, AI audits, ongoing AI partnership, automation and custom software.",
     },
     contact: { title: "Contact – Nexauva", description: "Book a free call or send us a message." },
   },
@@ -18,7 +18,7 @@ export const en = {
   hero: {
     tagline: "The AI engineer who builds, not just advises",
     subtitle:
-      "AI workshops, audits and Fractional Head of AI for companies in Europe, North Africa and the Gulf.",
+      "AI workshops, audits and ongoing AI partnership for companies in Europe, North Africa and the Gulf.",
     cta: "Book a free 30-min call",
     scroll: "Scroll to features",
   },
@@ -144,7 +144,7 @@ export const en = {
         cta: "Start an Audit",
       },
       {
-        name: "Fractional Head of AI",
+        name: "AI Partner",
         price: "from €1,500",
         period: "per month",
         description:

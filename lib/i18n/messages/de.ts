@@ -5,7 +5,7 @@ export const de: Messages = {
     home: {
       title: "Nexauva – KI-Workshops, KI-Audits und Softwareentwicklung",
       description:
-        "Nexauva bringt KI in Ihr Unternehmen: KI-Workshop, KI-Audit, Fractional Head of AI, Automatisierung und individuelle Software.",
+        "Nexauva bringt KI in Ihr Unternehmen: KI-Workshop, KI-Audit, laufende KI-Partnerschaft, Automatisierung und individuelle Software.",
     },
     contact: { title: "Kontakt – Nexauva", description: "Buchen Sie ein kostenloses Gespräch oder schreiben Sie uns." },
   },
@@ -25,7 +25,7 @@ export const de: Messages = {
   hero: {
     tagline: "Der KI-Ingenieur, der baut und nicht nur berät",
     subtitle:
-      "KI-Workshops, KI-Audits und Fractional Head of AI für Unternehmen in Europa, Nordafrika und der Golfregion.",
+      "KI-Workshops, KI-Audits und laufende KI-Partnerschaft für Unternehmen in Europa, Nordafrika und der Golfregion.",
     cta: "Kostenloses 30-Minuten-Gespräch buchen",
     scroll: "Zu den Leistungen scrollen",
   },
@@ -151,7 +151,7 @@ export const de: Messages = {
         cta: "Audit starten",
       },
       {
-        name: "Fractional Head of AI",
+        name: "KI-Partner",
         price: "ab 1.500 €",
         period: "pro Monat",
         description:
