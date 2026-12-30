@@ -41,10 +41,10 @@ const services = [
   },
   {
     icon: Headphones,
-    title: "Dedicated Support & Training",
+    title: "Support & Handover",
     description:
-      "Get expert guidance every step of the way with our dedicated support team and comprehensive training programs.",
-    features: ["Email support", "Onboarding training", "Documentation", "Regular check-ins"],
+      "Get expert guidance every step of the way with clear documentation and a structured handover.",
+    features: ["Email support", "Structured handover", "Documentation", "Regular check-ins"],
   },
 ]
 

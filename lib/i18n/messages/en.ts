@@ -3,7 +3,7 @@ export const en = {
     home: {
       title: "Nexauva – Where Ideas Meet Intelligence",
       description:
-        "Nexauva delivers intelligent AI solutions: AI workshops, AI audits, ongoing AI partnership, automation and custom software.",
+        "Nexauva is an AI consultancy: AI diagnostic, AI pilot, ongoing AI advisory, automation and custom software.",
     },
     contact: { title: "Contact – Nexauva", description: "Book a free call or send us a message." },
   },
@@ -18,7 +18,7 @@ export const en = {
   hero: {
     tagline: "The AI engineer who builds, not just advises",
     subtitle:
-      "AI workshops, audits and ongoing advice for companies in French-speaking Europe, North Africa and the Gulf.",
+      "AI consulting from strategy to working software, for companies in French-speaking Europe, North Africa and the Gulf.",
     cta: "Book a free 30-min call",
     scroll: "Scroll to features",
   },
@@ -108,29 +108,15 @@ export const en = {
   offers: {
     title: "Work",
     accent: "With Me",
-    subtitle: "Three clear packages with a fixed scope, so you know what you get and what it costs.",
-    highlight: "Good first step",
+    subtitle:
+      "Three steps: find where AI pays off, prove it with a pilot, then scale what works. You decide after each step.",
+    highlight: "Start here",
     note:
       "For business customers. Prices exclude VAT and travel. Projects in the Gulf, larger scopes, and prototypes or AI agents: price on request.",
     hourly: { label: "Hourly consulting: €200/hour", oneHour: "Book 1 hour", fiveHours: "5-hour package (€800)" },
     items: [
       {
-        name: "AI Workshop",
-        price: "€2,500",
-        period: "1 day, up to 20 people",
-        description:
-          "Your leadership or team leaves with a shared understanding of AI and a concrete list of what to do first",
-        features: [
-          "Preparation call, tailored to your industry and tools",
-          "Hands-on work with use cases from your company",
-          "Prioritised list of AI opportunities",
-          "Written summary and attendance record for your EU AI Act training files",
-          "On-site or remote, in English, French, German or Arabic",
-        ],
-        cta: "Book a Workshop",
-      },
-      {
-        name: "AI Audit",
+        name: "AI Diagnostic",
         price: "€2,900",
         period: "2 weeks, one department",
         description:
@@ -139,22 +125,37 @@ export const en = {
           "Interviews with your key people",
           "Review of up to 3 processes, including data and tools",
           "Estimated savings and cost for each use case",
-          "Vendor-neutral tool recommendations",
-          "Written report with a 90-day plan",
+          "Vendor-neutral recommendations",
+          "Written report with a 90-day roadmap",
         ],
-        cta: "Start an Audit",
+        cta: "Start with a Diagnostic",
       },
       {
-        name: "AI Partner",
+        name: "AI Pilot",
+        price: "On request",
+        period: "fixed price, one use case",
+        description:
+          "Prove the value with a working solution before you commit to a larger investment",
+        features: [
+          "Success criteria agreed before the start",
+          "A working AI agent or automation",
+          "Connection to your existing tools",
+          "Results measured against the starting point",
+          "Clear recommendation: scale, adjust or stop",
+        ],
+        cta: "Discuss a Pilot",
+      },
+      {
+        name: "AI Advisory",
         price: "€1,500",
         period: "per month, 1 day",
         description:
-          "An experienced AI engineer at your side who keeps your AI projects on track",
+          "An independent AI engineer who helps your management make sound decisions as you scale",
         features: [
           "One day of work per month, planned in advance",
           "Priorities and progress review",
           "Review of architecture, tools and vendor offers",
-          "Coaching for your team",
+          "Decision papers for your management",
           "More days on request",
         ],
         cta: "Book a Call",

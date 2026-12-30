@@ -3,9 +3,9 @@ import type { Messages } from "../config"
 export const fr: Messages = {
   meta: {
     home: {
-      title: "Nexauva – Ateliers IA, audits IA et développement logiciel",
+      title: "Nexauva – Conseil en IA, diagnostic IA et développement logiciel",
       description:
-        "Nexauva intègre l'IA dans votre entreprise : atelier IA, audit IA, partenariat IA continu, automatisation et logiciels sur mesure.",
+        "Nexauva est un cabinet de conseil en IA : diagnostic IA, pilote IA, conseil IA continu, automatisation et logiciels sur mesure.",
     },
     contact: { title: "Contact – Nexauva", description: "Réservez un appel gratuit ou envoyez-nous un message." },
   },
@@ -25,7 +25,7 @@ export const fr: Messages = {
   hero: {
     tagline: "L'ingénieur IA qui construit, pas seulement qui conseille",
     subtitle:
-      "Ateliers IA, audits et accompagnement continu pour les entreprises d'Europe francophone, d'Afrique du Nord et du Golfe.",
+      "Conseil en IA, de la stratégie au logiciel opérationnel, pour les entreprises d'Europe francophone, d'Afrique du Nord et du Golfe.",
     cta: "Réserver un appel gratuit de 30 min",
     scroll: "Voir les services",
   },
@@ -115,29 +115,15 @@ export const fr: Messages = {
   offers: {
     title: "Travailler",
     accent: "avec moi",
-    subtitle: "Trois offres claires au périmètre fixe : vous savez ce que vous obtenez et ce que cela coûte.",
-    highlight: "Bon point de départ",
+    subtitle:
+      "Trois étapes : identifier où l'IA est rentable, le prouver avec un pilote, puis déployer ce qui fonctionne. Vous décidez après chaque étape.",
+    highlight: "Commencez ici",
     note:
       "Offres réservées aux entreprises. Prix hors taxes et hors frais de déplacement. Projets dans le Golfe, périmètres plus larges, prototypes et agents IA : prix sur demande.",
     hourly: { label: "Conseil à l'heure : 200 €/heure", oneHour: "Réserver 1 heure", fiveHours: "Forfait 5 heures (800 €)" },
     items: [
       {
-        name: "Atelier IA",
-        price: "2 500 €",
-        period: "1 jour, jusqu'à 20 personnes",
-        description:
-          "Votre direction ou votre équipe repart avec une compréhension commune de l'IA et une liste concrète de premières actions",
-        features: [
-          "Appel de préparation, adapté à votre secteur et à vos outils",
-          "Pratique sur des cas d'usage de votre entreprise",
-          "Liste priorisée des opportunités IA",
-          "Synthèse écrite et attestation de présence pour votre dossier de formation AI Act",
-          "Sur site ou à distance, en français, anglais, allemand ou arabe",
-        ],
-        cta: "Réserver un atelier",
-      },
-      {
-        name: "Audit IA",
+        name: "Diagnostic IA",
         price: "2 900 €",
         period: "2 semaines, un service",
         description:
@@ -146,22 +132,37 @@ export const fr: Messages = {
           "Entretiens avec vos interlocuteurs clés",
           "Revue de 3 processus maximum, données et outils compris",
           "Gains et coûts estimés pour chaque cas d'usage",
-          "Recommandations d'outils neutres vis-à-vis des éditeurs",
-          "Rapport écrit avec un plan à 90 jours",
+          "Recommandations neutres vis-à-vis des éditeurs",
+          "Rapport écrit avec une feuille de route à 90 jours",
         ],
-        cta: "Démarrer un audit",
+        cta: "Commencer le diagnostic",
       },
       {
-        name: "Partenaire IA",
+        name: "Pilote IA",
+        price: "Sur demande",
+        period: "prix fixe, un cas d'usage",
+        description:
+          "Prouvez la valeur avec une solution qui fonctionne avant d'investir davantage",
+        features: [
+          "Critères de réussite convenus avant le démarrage",
+          "Un agent IA ou une automatisation opérationnels",
+          "Connexion à vos outils existants",
+          "Résultats mesurés par rapport à la situation de départ",
+          "Recommandation claire : déployer, ajuster ou arrêter",
+        ],
+        cta: "Discuter d'un pilote",
+      },
+      {
+        name: "Conseil IA",
         price: "1 500 €",
         period: "par mois, 1 jour",
         description:
-          "Un ingénieur IA expérimenté à vos côtés pour garder vos projets IA sur les rails",
+          "Un ingénieur IA indépendant qui aide votre direction à prendre les bonnes décisions pendant le déploiement",
         features: [
           "Un jour de travail par mois, planifié à l'avance",
           "Revue des priorités et de l'avancement",
           "Revue de l'architecture, des outils et des offres prestataires",
-          "Coaching de votre équipe",
+          "Notes de décision pour votre direction",
           "Jours supplémentaires sur demande",
         ],
         cta: "Réserver un appel",

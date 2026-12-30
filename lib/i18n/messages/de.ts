@@ -3,9 +3,9 @@ import type { Messages } from "../config"
 export const de: Messages = {
   meta: {
     home: {
-      title: "Nexauva – KI-Workshops, KI-Audits und Softwareentwicklung",
+      title: "Nexauva – KI-Beratung, KI-Diagnose und Softwareentwicklung",
       description:
-        "Nexauva bringt KI in Ihr Unternehmen: KI-Workshop, KI-Audit, laufende KI-Partnerschaft, Automatisierung und individuelle Software.",
+        "Nexauva ist eine KI-Beratung: KI-Diagnose, KI-Pilotprojekt, laufende KI-Beratung, Automatisierung und individuelle Software.",
     },
     contact: { title: "Kontakt – Nexauva", description: "Buchen Sie ein kostenloses Gespräch oder schreiben Sie uns." },
   },
@@ -25,7 +25,7 @@ export const de: Messages = {
   hero: {
     tagline: "Der KI-Ingenieur, der baut und nicht nur berät",
     subtitle:
-      "KI-Workshops, KI-Audits und laufende Beratung für Unternehmen im französischsprachigen Europa, in Nordafrika und der Golfregion.",
+      "KI-Beratung von der Strategie bis zur fertigen Software, für Unternehmen im französischsprachigen Europa, in Nordafrika und der Golfregion.",
     cta: "Kostenloses 30-Minuten-Gespräch buchen",
     scroll: "Zu den Leistungen scrollen",
   },
@@ -115,29 +115,15 @@ export const de: Messages = {
   offers: {
     title: "Zusammenarbeit",
     accent: "mit mir",
-    subtitle: "Drei klare Pakete mit festem Umfang. So wissen Sie, was Sie bekommen und was es kostet.",
-    highlight: "Guter Einstieg",
+    subtitle:
+      "Drei Schritte: herausfinden, wo sich KI lohnt, es mit einem Pilotprojekt belegen, dann ausbauen, was funktioniert. Sie entscheiden nach jedem Schritt neu.",
+    highlight: "Hier starten",
     note:
       "Angebot für Geschäftskunden. Preise zzgl. MwSt. und Reisekosten. Projekte in der Golfregion, größere Vorhaben sowie Prototypen und KI-Agenten: Preis auf Anfrage.",
     hourly: { label: "Beratung auf Stundenbasis: 200 €/Stunde", oneHour: "1 Stunde buchen", fiveHours: "5-Stunden-Paket (800 €)" },
     items: [
       {
-        name: "KI-Workshop",
-        price: "2.500 €",
-        period: "1 Tag, bis 20 Personen",
-        description:
-          "Ihre Führungsebene oder Ihr Team gewinnt ein gemeinsames Verständnis von KI und eine konkrete Liste der ersten Schritte",
-        features: [
-          "Vorgespräch, zugeschnitten auf Ihre Branche und Ihre Tools",
-          "Praktische Arbeit an Anwendungsfällen aus Ihrem Unternehmen",
-          "Priorisierte Liste Ihrer KI-Chancen",
-          "Schriftliche Zusammenfassung und Teilnahmenachweis für Ihre Schulungsunterlagen zur KI-Verordnung",
-          "Vor Ort oder remote, auf Deutsch, Englisch, Französisch oder Arabisch",
-        ],
-        cta: "Workshop buchen",
-      },
-      {
-        name: "KI-Audit",
+        name: "KI-Diagnose",
         price: "2.900 €",
         period: "2 Wochen, eine Abteilung",
         description:
@@ -146,22 +132,37 @@ export const de: Messages = {
           "Interviews mit Ihren wichtigsten Ansprechpartnern",
           "Prüfung von bis zu 3 Prozessen samt Daten und Tools",
           "Geschätzte Einsparung und Kosten je Anwendungsfall",
-          "Anbieterneutrale Tool-Empfehlungen",
-          "Schriftlicher Bericht mit 90-Tage-Plan",
+          "Anbieterneutrale Empfehlungen",
+          "Schriftlicher Bericht mit 90-Tage-Roadmap",
         ],
-        cta: "Audit starten",
+        cta: "Mit der Diagnose starten",
       },
       {
-        name: "KI-Partner",
+        name: "KI-Pilot",
+        price: "Auf Anfrage",
+        period: "Festpreis, ein Anwendungsfall",
+        description:
+          "Belegen Sie den Nutzen mit einer funktionierenden Lösung, bevor Sie mehr investieren",
+        features: [
+          "Erfolgskriterien vor dem Start vereinbart",
+          "Ein funktionierender KI-Agent oder eine Automatisierung",
+          "Anbindung an Ihre bestehenden Tools",
+          "Ergebnisse im Vergleich zum Ausgangswert gemessen",
+          "Klare Empfehlung: ausbauen, anpassen oder beenden",
+        ],
+        cta: "Pilot besprechen",
+      },
+      {
+        name: "KI-Beratung",
         price: "1.500 €",
         period: "pro Monat, 1 Tag",
         description:
-          "Ein erfahrener KI-Ingenieur an Ihrer Seite, der Ihre KI-Projekte auf Kurs hält",
+          "Ein unabhängiger KI-Ingenieur, der Ihrer Geschäftsführung beim Ausbau zu fundierten Entscheidungen verhilft",
         features: [
           "Ein Arbeitstag pro Monat, im Voraus geplant",
           "Überprüfung von Prioritäten und Fortschritt",
           "Prüfung von Architektur, Tools und Anbieterangeboten",
-          "Coaching für Ihr Team",
+          "Entscheidungsvorlagen für Ihre Geschäftsführung",
           "Weitere Tage auf Anfrage",
         ],
         cta: "Gespräch buchen",

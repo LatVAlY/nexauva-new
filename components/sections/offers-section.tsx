@@ -9,7 +9,7 @@ const CALENDLY = "https://calendly.com/hello-nexauva/30min"
 const STRIPE_ONE_HOUR = "https://buy.stripe.com/bJeeVec1V8BA2kG1lu5Vu01"
 const STRIPE_FIVE_HOURS = "https://buy.stripe.com/eVqdRa4ztdVU4sOd4c5Vu00"
 
-// Index of the highlighted offer (AI Workshop)
+// Index of the highlighted offer (AI Diagnostic)
 const HIGHLIGHTED = 0
 
 export function OffersSection() {
