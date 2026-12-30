@@ -276,6 +276,8 @@ export const fr: Messages = {
       subject: "Objet",
       message: "Votre message",
       submit: "Envoyer le message",
+      privacyNote:
+        "Nous utilisons vos données uniquement pour répondre à votre demande. L'envoi passe par EmailJS. En savoir plus :",
       sending: "Envoi en cours...",
       sentTitle: "Message envoyé !",
       sentText: "Nous vous répondrons rapidement.",

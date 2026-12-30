@@ -269,6 +269,8 @@ export const en = {
       subject: "Subject Of Interest",
       message: "How may we assist you?",
       submit: "Send Your Message",
+      privacyNote:
+        "We use your details only to answer your enquiry. The form is sent through EmailJS. More in our",
       sending: "Sending...",
       sentTitle: "Message sent!",
       sentText: "We'll get back to you soon.",

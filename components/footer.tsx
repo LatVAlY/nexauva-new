@@ -13,7 +13,7 @@ export function Footer() {
     { href: locale === "en" ? "/services" : `/${locale}#offers`, label: t.nav.services },
     { href: localizedHref(locale, "/contact"), label: t.nav.contact },
     { href: locale === "de" ? "/impressum" : "/en/imprint", label: t.footer.imprint },
-    { href: "/privacy", label: t.footer.privacy },
+    { href: locale === "de" ? "/datenschutz" : "/privacy", label: t.footer.privacy },
   ];
 
   const socialLinks = [

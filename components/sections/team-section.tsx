@@ -1,5 +1,6 @@
 "use client"
 
+import Image from "next/image"
 import { useLocale } from "@/components/locale-provider"
 
 type Social = {
@@ -106,8 +107,7 @@ export function TeamSection() {
                 </div>
                 {/* Profile Picture */}
                 <div className="absolute top-6 start-6 w-20 h-20 rounded-lg overflow-hidden">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={member.image} alt={`${member.name} profile picture`} className="w-full h-full object-cover" />
+                  <Image src={member.image} alt={`${member.name} profile picture`} width={80} height={80} className="w-full h-full object-cover" />
                 </div>
                 {/* Light Overlay */}
                 <div className="absolute inset-0 bg-[radial-gradient(50%_50%_at_93.7%_8.1%,_rgba(184,199,217,0.5)_0%,_rgba(4,7,13,0)_100%)] opacity-10 pointer-events-none" />

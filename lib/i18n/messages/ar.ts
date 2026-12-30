@@ -262,6 +262,8 @@ export const ar: Messages = {
       subject: "الموضوع",
       message: "رسالتك",
       submit: "إرسال الرسالة",
+      privacyNote:
+        "نستخدم بياناتك للرد على استفسارك فقط، ويُرسل النموذج عبر خدمة EmailJS. للمزيد:",
       sending: "جارٍ الإرسال...",
       sentTitle: "تم إرسال الرسالة!",
       sentText: "سنرد عليك قريبًا.",

@@ -28,6 +28,9 @@ const steps = [
   },
 ]
 
+// Load through our own domain so the visitor's browser doesn't contact the image host
+const proxied = (src: string) => `/_next/image?url=${encodeURIComponent(src)}&w=640&q=75`
+
 export function InteractiveProcessSection() {
   const [currentStep, setCurrentStep] = useState(0)
 
@@ -116,7 +119,7 @@ export function InteractiveProcessSection() {
                   >
                     <motion.div
                       className="w-full h-52 sm:h-64 md:w-96 md:h-96 relative overflow-hidden bg-cover bg-center rounded-t-xl md:rounded-l-xl md:rounded-tr-none"
-                      style={{ backgroundImage: `url('${steps[currentStep].image}')` }}
+                      style={{ backgroundImage: `url('${proxied(steps[currentStep].image)}')` }}
                       initial={{ opacity: 0, scale: 1.02 }}
                       animate={{ opacity: 1, scale: 1 }}
                       exit={{ opacity: 0, scale: 0.98 }}
